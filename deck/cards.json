@@ -1,5 +1,2838 @@
 [
  {
+  "id": "c825d733217f",
+  "key": "can-drones-survive-forever-by-stealing-power-directly-from-power-lines-",
+  "created_at": "2026-12-12T01:35:18.603646+00:00",
+  "kind": "hot",
+  "question": "Can drones survive forever by stealing power directly from power lines?",
+  "hook": "This flying robot never needs to go home.",
+  "about": "Engineers have developed autonomous drones capable of perching directly on high-voltage power cables to recharge. By tapping the surrounding electromagnetic field, these machines can monitor critical infrastructure indefinitely without returning to a docking station.",
+  "surprise": "Can drones really recharge without plugging in via electromagnetic induction?",
+  "series": "How It Works (cutaway)",
+  "audience": "tech & AI",
+  "format": "both",
+  "scores": {
+   "curiosity": [
+    5,
+    "Vampire drones sound like science fiction."
+   ],
+   "explainability": [
+    5,
+    "Magnetic fields animate cleanly with cutaways."
+   ],
+   "shelf_life": [
+    4,
+    "Infrastructure robotics will expand for years."
+   ],
+   "money": [
+    4,
+    "Tech hardware companies love robotics content."
+   ]
+  },
+  "risk": "",
+  "search_query": "drone recharge power lines",
+  "wiki_title": "Electromagnetic induction",
+  "stats": {
+   "hn_points": 105,
+   "hn_comments": 53,
+   "wiki_article": "Electromagnetic induction",
+   "wiki_avg_30d": 281,
+   "wiki_views_24h": 291,
+   "wiki_change_pct": 4
+  },
+  "origin": {
+   "time": "2026-12-11T15:26:35+00:00",
+   "hours_ago": 10.1
+  },
+  "sources": [
+   {
+    "src": "hacker_news",
+    "title": "Drones that land on live power lines and recharge from the magnetic field",
+    "url": "https://blog.adafruit.com/2026/11/18/drones-that-land-on-live-power-lines-and-recharge-from-the-magnetic-field/"
+   }
+  ],
+  "demand": 58,
+  "competition": null,
+  "quality": 90,
+  "opportunity": 70
+ },
+ {
+  "id": "e1d20e44581f",
+  "key": "why-does-almost-every-fundamental-physics-equation-contain-a-square-",
+  "created_at": "2026-12-12T01:35:18.603646+00:00",
+  "kind": "hot",
+  "question": "Why does almost every fundamental physics equation contain a square?",
+  "hook": "Physics is secretly obsessed with squared numbers.",
+  "about": "From kinetic energy to general relativity, squared terms appear in virtually every fundamental equation governing nature. These quadratic forms emerge naturally because nature balances minimum energy states and geometric distance across spacetime.",
+  "surprise": "Why do quadratic forms appear in almost every conservation law?",
+  "series": "How It Works (cutaway)",
+  "audience": "students",
+  "format": "long",
+  "scores": {
+   "curiosity": [
+    4,
+    "Viewers love uncovering hidden universe patterns."
+   ],
+   "explainability": [
+    4,
+    "Geometric squares draw effortlessly on screen."
+   ],
+   "shelf_life": [
+    5,
+    "Fundamental physics principles never become outdated."
+   ],
+   "money": [
+    2,
+    "Educational math videos attract lower CPMs."
+   ]
+  },
+  "risk": "",
+  "search_query": "quadratic forms in physics",
+  "wiki_title": "Quadratic form",
+  "stats": {
+   "hn_points": 76,
+   "hn_comments": 48,
+   "wiki_article": "Quadratic form",
+   "wiki_avg_30d": 152,
+   "wiki_views_24h": 160,
+   "wiki_change_pct": 5
+  },
+  "origin": {
+   "time": "2026-12-11T17:36:09+00:00",
+   "hours_ago": 8.0
+  },
+  "sources": [
+   {
+    "src": "hacker_news",
+    "title": "Secret Squares: Why Do Quadratic Forms Rule Physics?",
+    "url": "https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/"
+   }
+  ],
+  "demand": 53,
+  "competition": null,
+  "quality": 75,
+  "opportunity": 61
+ },
+ {
+  "id": "1ebd6a031258",
+  "key": "how-do-crypto-hackers-steal-millions-without-breaking-any-blockchain-encryption-",
+  "created_at": "2026-12-12T01:35:18.603646+00:00",
+  "kind": "hot",
+  "question": "How do crypto hackers steal millions without breaking any blockchain encryption?",
+  "hook": "Hackers never break the math, just keys.",
+  "about": "Recent exploits across Bullpen and Hegic drained millions not by hacking blockchains, but through stolen private keys and supply chain compromises. Understanding how attackers target human infrastructure reveals the fragile bottleneck behind decentralized finance.",
+  "surprise": "Did Hegic lose $1.9 million simply because a private key was compromised?",
+  "series": "Money Moves (charts)",
+  "audience": "finance & crypto",
+  "format": "both",
+  "scores": {
+   "curiosity": [
+    4,
+    "Heist mechanics always hook curious viewers."
+   ],
+   "explainability": [
+    4,
+    "Key theft translates well into diagrams."
+   ],
+   "shelf_life": [
+    3,
+    "Crypto security vulnerabilities evolve very quickly."
+   ],
+   "money": [
+    5,
+    "Fintech and crypto advertisers pay top-tier."
+   ]
+  },
+  "risk": "",
+  "search_query": "how crypto private keys get stolen",
+  "wiki_title": "Private key",
+  "stats": {
+   "hack_usd": 2570000,
+   "wiki_article": "Private key",
+   "wiki_avg_30d": 6,
+   "wiki_views_24h": 4,
+   "wiki_change_pct": -38
+  },
+  "origin": {
+   "time": "2026-11-24T00:00:00+00:00",
+   "hours_ago": 433.6
+  },
+  "sources": [
+   {
+    "src": "defillama_hacks",
+    "title": "Bullpen hack: $2.6M via Unknown",
+    "url": "https://defillama.com/hacks"
+   },
+   {
+    "src": "defillama_hacks",
+    "title": "Hegic hack: $1.9M via Private Key Compromised",
+    "url": "https://defillama.com/hacks"
+   },
+   {
+    "src": "defillama_hacks",
+    "title": "Atoshi Bridge hack: $0.1M via Deployer Key Compromised",
+    "url": "https://defillama.com/hacks"
+   },
+   {
+    "src": "defillama_hacks",
+    "title": "DorkFi hack: $0.0M via Key Leaked via Infrastructure",
+    "url": "https://defillama.com/hacks"
+   },
+   {
+    "src": "defillama_hacks",
+    "title": "ICPSwap hack: $0.0M via Swap Logic Flaw",
+    "url": "https://defillama.com/hacks"
+   },
+   {
+    "src": "defillama_hacks",
+    "title": "DiversiFi hack: $0.4M via Supply Chain Attack",
+    "url": "https://defillama.com/hacks"
+   }
+  ],
+  "demand": 15,
+  "competition": null,
+  "quality": 80,
+  "opportunity": 46
+ },
+ {
+  "id": "127a86655a8c",
+  "key": "how-does-india-s-national-pension-system-turn-small-savings-into-crores-",
+  "created_at": "2026-12-12T01:35:18.603646+00:00",
+  "kind": "hot",
+  "question": "How does India's National Pension System turn small savings into crores?",
+  "hook": "A monthly pocket change retirement formula decoded.",
+  "about": "India's National Pension System offers citizens a market-linked retirement framework with ultra-low fund management charges. By leveraging the power of equity compounding and tax tiering, it provides an engine for long-term wealth creation.",
+  "surprise": "Does NPS have among the world's lowest fund management costs?",
+  "series": "Money Moves (charts)",
+  "audience": "India-first",
+  "format": "long",
+  "scores": {
+   "curiosity": [
+    4,
+    "Young earners urgently seek retirement security."
+   ],
+   "explainability": [
+    5,
+    "Compounding graphs tell a clear story."
+   ],
+   "shelf_life": [
+    5,
+    "Retirement planning remains relevant for decades."
+   ],
+   "money": [
+    5,
+    "Financial investment topics attract premium rates."
+   ]
+  },
+  "risk": "",
+  "search_query": "national pension system explained",
+  "wiki_title": "National Pension System",
+  "stats": {
+   "google_searches": "100+",
+   "google_geo": "IN",
+   "wiki_article": "National Pension System",
+   "wiki_avg_30d": 73,
+   "wiki_views_24h": 86,
+   "wiki_change_pct": 18
+  },
+  "origin": {
+   "time": "2026-12-11T17:20:00-08:00",
+   "hours_ago": 0.3
+  },
+  "sources": [
+   {
+    "src": "google_trends_IN",
+    "title": "\u0930\u093e\u0937\u094d\u091f\u094d\u0930\u0940\u092f \u092a\u0947\u0902\u0936\u0928 \u092a\u094d\u0930\u0923\u093e\u0932\u0940",
+    "url": "https://www.jagran.com/news/national-jitendra-singh-assures-action-on-nps-employees-pension-demands-40465743.html"
+   }
+  ],
+  "demand": 34,
+  "competition": null,
+  "quality": 95,
+  "opportunity": 61
+ },
+ {
+  "id": "5ce3253ffb6f",
+  "key": "why-did-grand-theft-auto-vi-take-over-twelve-years-to-make-",
+  "created_at": "2026-12-12T01:35:18.603646+00:00",
+  "kind": "hot",
+  "question": "Why did Grand Theft Auto VI take over twelve years to make?",
+  "hook": "The most expensive virtual world ever built.",
+  "about": "Rockstar Games has spent over a decade and hundreds of millions building Grand Theft Auto VI. Simulating living ecosystems, complex AI routines, and photorealistic physics requires technological engineering on the scale of an operating system.",
+  "surprise": "Why does modern open-world game development take entire decades?",
+  "series": "How It Works (cutaway)",
+  "audience": "movie & pop culture",
+  "format": "both",
+  "scores": {
+   "curiosity": [
+    5,
+    "GTA VI is among most anticipated."
+   ],
+   "explainability": [
+    4,
+    "Layered game physics animate very well."
+   ],
+   "shelf_life": [
+    4,
+    "Interest will remain high until release."
+   ],
+   "money": [
+    4,
+    "Gaming brands pay solid sponsorship rates."
+   ]
+  },
+  "risk": "needs copyrighted footage",
+  "search_query": "gta 6 development technology explained",
+  "wiki_title": "Grand Theft Auto VI",
+  "stats": {
+   "wiki_views_24h": 45203,
+   "wiki_change_pct": -18,
+   "wiki_7d": [
+    57805,
+    56109,
+    60766,
+    58540,
+    49811,
+    45796,
+    45203
+   ],
+   "wiki_article": "Grand Theft Auto VI",
+   "wiki_avg_30d": 161999,
+   "yt_results": 1000000,
+   "yt_top_views": 1976725,
+   "yt_median_top10_views": 256525,
+   "yt_recent_in_top10": 2,
+   "yt_top_title": "GTA 6\u2019s development explained in 8 minutes",
+   "yt_top_channel": "Continue Anyway",
+   "yt_top_url": "https://youtu.be/tUyjmeDG3Rw",
+   "yt_query": "gta 6 development technology explained"
+  },
+  "origin": null,
+  "sources": [
+   {
+    "src": "wikipedia",
+    "title": "Grand Theft Auto VI",
+    "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI"
+   }
+  ],
+  "demand": 92,
+  "competition": 60,
+  "quality": 85,
+  "opportunity": 81
+ },
+ {
+  "id": "87340a9436e6",
+  "key": "why-did-time-magazine-name-hitler-and-stalin-person-of-the-year-",
+  "created_at": "2026-12-12T01:35:18.603646+00:00",
+  "kind": "hot",
+  "question": "Why did Time Magazine name Hitler and Stalin Person of the Year?",
+  "hook": "This famous magazine title is not an honor.",
+  "about": "Every December, Time Magazine selects a person, group, or idea that shaped the news most during the past twelve months. Many people misunderstand the selection as an endorsement, overlooking controversial past winners like Adolf Hitler and Joseph Stalin.",
+  "surprise": "Did Time Magazine name Adolf Hitler its Man of the Year in 1938?",
+  "series": "What Actually Happened (mini-doc)",
+  "audience": "general curious",
+  "format": "both",
+  "scores": {
+   "curiosity": [
+    5,
+    "Viewers are shocked by past recipients."
+   ],
+   "explainability": [
+    4,
+    "Magazine covers make engaging visual props."
+   ],
+   "shelf_life": [
+    5,
+    "The annual tradition makes this evergreen."
+   ],
+   "money": [
+    3,
+    "Historical journalism has moderate sponsor appeal."
+   ]
+  },
+  "risk": "",
+  "search_query": "history of time person of the year",
+  "wiki_title": "Time Person of the Year",
+  "stats": {
+   "wiki_views_24h": 85064,
+   "wiki_change_pct": 2568,
+   "wiki_7d": [
+    2394,
+    1878,
+    2074,
+    3529,
+    3954,
+    5299,
+    85064
+   ],
+   "wiki_article": "Time Person of the Year",
+   "wiki_avg_30d": 5420,
+   "yt_results": 1000000,
+   "yt_top_views": 76091,
+   "yt_median_top10_views": 5773,
+   "yt_recent_in_top10": 4,
+   "yt_top_title": "\"Time's Person of the YEAR: From 1930 to Trump in 2024\u00b7\"",
+   "yt_top_channel": "Global Statistics Visualized",
+   "yt_top_url": "https://youtu.be/dks5frBM4es",
+   "yt_query": "history of time person of the year"
+  },
+  "origin": null,
+  "sources": [
+   {
+    "src": "wikipedia",
+    "title": "Time Person of the Year",
+    "url": "https://en.wikipedia.org/wiki/Time_Person_of_the_Year"
+   }
+  ],
+  "demand": 89,
+  "competition": 50,
+  "quality": 85,
+  "opportunity": 82
+ },
+ {
+  "id": "0d6c7775f242",
+  "key": "what-if-you-could-borrow-rare-synthesizers-just-like-public-library-books-",
+  "created_at": "2026-12-12T01:35:18.603646+00:00",
+  "kind": "hot",
+  "question": "What if you could borrow rare synthesizers just like public library books?",
+  "hook": "Checking out a Moog synthesizer like a book.",
+  "about": "Saint-Denis in France is launching the country's first public electronic instrument library, allowing musicians to borrow expensive hardware for free. This initiative aims to democratize access to costly music production gear that is typically restricted to commercial recording studios.",
+  "surprise": "Can any registered library member borrow professional synthesizers for free?",
+  "series": "True Weird Stories (comic)",
+  "audience": "general curious",
+  "format": "short",
+  "scores": {
+   "curiosity": [
+    4,
+    "The idea of instrument libraries feels novel."
+   ],
+   "explainability": [
+    4,
+    "Comic vignettes capture eccentric audio nerds."
+   ],
+   "shelf_life": [
+    4,
+    "Alternative public library programs stay fascinating."
+   ],
+   "money": [
+    2,
+    "Public cultural institutions offer low monetization."
+   ]
+  },
+  "risk": "",
+  "search_query": "electronic instrument library saint denis",
+  "wiki_title": "Saint-Denis, Seine-Saint-Denis",
+  "stats": {
+   "hn_points": 19,
+   "hn_comments": 0,
+   "wiki_article": "Saint-Denis, Seine-Saint-Denis",
+   "wiki_avg_30d": 288,
+   "wiki_views_24h": 284,
+   "wiki_change_pct": -1
+  },
+  "origin": {
+   "time": "2026-12-08T10:53:37+00:00",
+   "hours_ago": 86.7
+  },
+  "sources": [
+   {
+    "src": "hacker_news",
+    "title": "France's first electronic instrument library to open in Saint-Denis",
+    "url": "https://djmag.com/news/frances-first-electronic-instrument-library-open-saint-denis"
+   }
+  ],
+  "demand": 44,
+  "competition": null,
+  "quality": 70,
+  "opportunity": 55
+ },
+ {
+  "id": "6aebe81826bb",
+  "key": "why-did-the-author-of-dune-destroy-his-own-hero-s-reputation-",
+  "created_at": "2026-12-12T01:35:18.603646+00:00",
+  "kind": "hot",
+  "question": "Why did the author of Dune destroy his own hero's reputation?",
+  "hook": "Paul Atreides was never supposed to be heroic.",
+  "about": "Following the worldwide success of Dune, author Frank Herbert felt readers fundamentally misunderstood Paul Atreides as a triumphant savior. He wrote Dune Messiah specifically to deconstruct charismatic leadership and depict his hero as an uncontrollable galactic tyrant.",
+  "surprise": "Did Frank Herbert write the sequel solely to warn against trusting heroes?",
+  "series": "What Actually Happened (mini-doc)",
+  "audience": "movie & pop culture",
+  "format": "long",
+  "scores": {
+   "curiosity": [
+    5,
+    "Massive global fascination with Dune lore."
+   ],
+   "explainability": [
+    4,
+    "Book arcs visualize clearly through animation."
+   ],
+   "shelf_life": [
+    4,
+    "Relevant throughout the entire franchise rollout."
+   ],
+   "money": [
+    3,
+    "Entertainment commentary yields average advertising income."
+   ]
+  },
+  "risk": "",
+  "search_query": "dune messiah paul atreides villain",
+  "wiki_title": "Dune: Part Three",
+  "stats": {
+   "wiki_views_24h": 89322,
+   "wiki_change_pct": 129,
+   "wiki_7d": [
+    45606,
+    36628,
+    35856,
+    36631,
+    34851,
+    44331,
+    89322
+   ],
+   "wiki_article": "Dune: Part Three",
+   "wiki_avg_30d": 25339,
+   "yt_results": 343890,
+   "yt_top_views": 1086205,
+   "yt_median_top10_views": 30040,
+   "yt_recent_in_top10": 3,
+   "yt_top_title": "Why Paul is the REAL villain of Dune.",
+   "yt_top_channel": "English Jobs Japan",
+   "yt_top_url": "https://youtu.be/YQ2MYV_jUtg",
+   "yt_query": "dune messiah paul atreides villain"
+  },
+  "origin": null,
+  "sources": [
+   {
+    "src": "wikipedia",
+    "title": "Dune: Part Three",
+    "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three"
+   }
+  ],
+  "demand": 92,
+  "competition": 54,
+  "quality": 80,
+  "opportunity": 80
+ },
+ {
+  "id": "ec9d5f347c3d",
+  "key": "how-did-a-tiny-himalayan-state-ban-all-chemical-pesticides-and-survive-",
+  "created_at": "2026-12-12T01:35:18.603646+00:00",
+  "kind": "hot",
+  "question": "How did a tiny Himalayan state ban all chemical pesticides and survive?",
+  "hook": "This mountain region banned all chemical farming.",
+  "about": "Sikkim achieved global recognition by converting one hundred percent of its agricultural farmland to organic practices. The transition required banning synthetic fertilizers, restructuring food supply chains, and educating thousands of traditional farmers.",
+  "surprise": "Did Sikkim legally ban all synthetic chemical pesticides statewide?",
+  "series": "What Actually Happened (mini-doc)",
+  "audience": "India-first",
+  "format": "both",
+  "scores": {
+   "curiosity": [
+    4,
+    "Organic transformation against odds captivates viewers."
+   ],
+   "explainability": [
+    4,
+    "Maps and farming animations work beautifully."
+   ],
+   "shelf_life": [
+    5,
+    "Sustainable agriculture models remain perpetually relevant."
+   ],
+   "money": [
+    3,
+    "Green sustainability themes attract specialized advertisers."
+   ]
+  },
+  "risk": "",
+  "search_query": "how sikkim became organic state",
+  "wiki_title": "Sikkim",
+  "stats": {
+   "google_searches": "100+",
+   "google_geo": "IN",
+   "wiki_article": "Sikkim",
+   "wiki_avg_30d": 1317,
+   "wiki_views_24h": 1124,
+   "wiki_change_pct": -15
+  },
+  "origin": {
+   "time": "2026-12-11T17:10:00-08:00",
+   "hours_ago": 0.4
+  },
+  "sources": [
+   {
+    "src": "google_trends_IN",
+    "title": "\u09b8\u09bf\u0995\u09bf\u09ae",
+    "url": "https://www.anandabazar.com/india/loksabha-seat-delimitation-necessary-approval-from-the-legislative-assemblies-of-14-out-of-the-28-states-has-been-obtained-prnt/cid/1732410"
+   }
+  ],
+  "demand": 54,
+  "competition": null,
+  "quality": 80,
+  "opportunity": 64
+ },
+ {
+  "id": "2ff2d40349d8",
+  "key": "how-does-someone-actually-qualify-to-challenge-the-world-chess-champion-",
+  "created_at": "2026-12-12T01:35:18.603646+00:00",
+  "kind": "hot",
+  "question": "How does someone actually qualify to challenge the World Chess Champion?",
+  "hook": "Winning a chess world title takes years.",
+  "about": "The World Chess Championship cycle is one of the most grueling qualification systems in all competitive mind sports. Players must fight through national circuits, global tournaments, and the Candidates tournament just to earn a one-on-one title showdown.",
+  "surprise": "Does a challenger need two full years to qualify?",
+  "series": "Versus (scoreboard)",
+  "audience": "students",
+  "format": "long",
+  "scores": {
+   "curiosity": [
+    4,
+    "Casual players rarely understand qualification brackets."
+   ],
+   "explainability": [
+    5,
+    "Tournament bracket trees animate very effortlessly."
+   ],
+   "shelf_life": [
+    4,
+    "The Candidates cycle repeats every two years."
+   ],
+   "money": [
+    3,
+    "Chess platforms and apps sponsor generously."
+   ]
+  },
+  "risk": "",
+  "search_query": "how world chess championship works",
+  "wiki_title": "World Chess Championship",
+  "stats": {
+   "wiki_views_24h": 35835,
+   "wiki_change_pct": 51,
+   "wiki_7d": [
+    20362,
+    15538,
+    19739,
+    26709,
+    35443,
+    24816,
+    35835
+   ],
+   "wiki_article": "World Chess Championship",
+   "wiki_avg_30d": 7797,
+   "yt_results": 1000000,
+   "yt_top_views": 2271396,
+   "yt_median_top10_views": 9407,
+   "yt_recent_in_top10": 3,
+   "yt_top_title": "WORLD CHESS CHAMPIONSHIP 2026 GAME 1 RECAP",
+   "yt_top_channel": "GothamChess",
+   "yt_top_url": "https://youtu.be/s3P7MPFDwnU",
+   "yt_query": "how world chess championship works"
+  },
+  "origin": null,
+  "sources": [
+   {
+    "src": "wikipedia",
+    "title": "World Chess Championship 2026",
+    "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2026"
+   }
+  ],
+  "demand": 82,
+  "competition": 49,
+  "quality": 80,
+  "opportunity": 77
+ },
+ {
+  "id": "68cfc62b1950",
+  "key": "how-do-scientists-get-caught-faking-random-numbers-in-papers-",
+  "created_at": "2026-12-12T01:35:18.603646+00:00",
+  "kind": "hot",
+  "question": "How do scientists get caught faking random numbers in papers?",
+  "hook": "Humans are shockingly terrible at faking true randomness.",
+  "about": "Researchers have built statistical techniques to detect when scientific papers quietly invent or fabricate random data. It reveals subtle patterns and unnatural distributions that humans leave behind whenever they try to act random.",
+  "surprise": "Statistical tools can spot when published science secretly relied on fabricated random numbers.",
+  "series": "How It Works (cutaway)",
+  "audience": "students",
+  "format": "long",
+  "scores": {
+   "curiosity": [
+    5,
+    "Everyone wonders how scientific frauds trip up"
+   ],
+   "explainability": [
+    5,
+    "Dice rolls and math distributions animate easily"
+   ],
+   "shelf_life": [
+    5,
+    "Scientific integrity methods remain relevant for decades"
+   ],
+   "money": [
+    3,
+    "Broad education appeal with modest ad CPM"
+   ]
+  },
+  "risk": "",
+  "search_query": "how to detect fake data",
+  "wiki_title": "Data fabrication",
+  "stats": {
+   "hn_points": 103,
+   "hn_comments": 7,
+   "wiki_article": "Data fabrication",
+   "wiki_avg_30d": 6,
+   "wiki_views_24h": 5,
+   "wiki_change_pct": -20
+  },
+  "origin": {
+   "time": "2026-12-11T21:40:53+00:00",
+   "hours_ago": 3.9
+  },
+  "sources": [
+   {
+    "src": "hacker_news",
+    "title": "Detecting unreported random number generation in scientific papers",
+    "url": "https://moreisdifferent.blog/p/detecting-random-number-generator"
+   }
+  ],
+  "demand": 52,
+  "competition": null,
+  "quality": 90,
+  "opportunity": 67
+ },
+ {
+  "id": "e9cfd398e04d",
+  "key": "how-vulnerable-are-global-airport-passport-and-border-systems-",
+  "created_at": "2026-12-12T01:35:18.603646+00:00",
+  "kind": "hot",
+  "question": "How vulnerable are global airport passport and border systems?",
+  "hook": "A single software flaw could let anyone cross borders.",
+  "about": "Security researchers regularly probe the software infrastructure powering international visas, passports, and immigration checkpoints. Uncovering bugs in these legacy cross-border databases highlights how fragile travel authorization really is.",
+  "surprise": "Vulnerabilities in border systems can theoretically grant unauthorized travel credentials undetected.",
+  "series": "What Actually Happened (mini-doc)",
+  "audience": "tech & AI",
+  "format": "long",
+  "scores": {
+   "curiosity": [
+    5,
+    "Border security flaws trigger universal intrigue"
+   ],
+   "explainability": [
+    4,
+    "Airport gates and network packets animate cleanly"
+   ],
+   "shelf_life": [
+    4,
+    "Immigration tech infrastructure rarely changes overnight"
+   ],
+   "money": [
+    4,
+    "Strong cybersecurity sponsor and viewer interest"
+   ]
+  },
+  "risk": "",
+  "search_query": "passport immigration system security flaws",
+  "wiki_title": "Biometric passport",
+  "stats": {
+   "hn_points": 475,
+   "hn_comments": 163,
+   "wiki_article": "Biometric passport",
+   "wiki_avg_30d": 194,
+   "wiki_views_24h": 193,
+   "wiki_change_pct": 0,
+   "yt_results": 775461,
+   "yt_top_views": 348386,
+   "yt_median_top10_views": 685,
+   "yt_recent_in_top10": 10,
+   "yt_top_title": "Hack exposes tech leaders' info online. Cyber expert reveals how he did it",
+   "yt_top_channel": "CNN",
+   "yt_top_url": "https://youtu.be/G-e1lJWJm8E",
+   "yt_query": "passport immigration system security flaws"
+  },
+  "origin": {
+   "time": "2026-12-11T08:17:03+00:00",
+   "hours_ago": 17.3
+  },
+  "sources": [
+   {
+    "src": "hacker_news",
+    "title": "Compromising Global Passport, Visa and Immigration Systems",
+    "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/"
+   }
+  ],
+  "demand": 74,
+  "competition": 58,
+  "quality": 85,
+  "opportunity": 74
+ },
+ {
+  "id": "cdf3126a3fd5",
+  "key": "how-do-ai-engineers-make-gpus-share-memory-without-crashing-",
+  "created_at": "2026-12-12T01:35:18.603646+00:00",
+  "kind": "hot",
+  "question": "How do AI engineers make GPUs share memory without crashing?",
+  "hook": "AI training usually hoards every gigabyte of memory.",
+  "about": "Modern AI infrastructure tools like vLLM now use sleep modes to hand nearly an entire GPU over to training tasks. By leaving as little as 3 MiB behind, clusters can switch workloads without costly cold reboots.",
+  "surprise": "A GPU process can go to sleep and retain merely 3 MiB of memory.",
+  "series": "How It Works (cutaway)",
+  "audience": "tech & AI",
+  "format": "both",
+  "scores": {
+   "curiosity": [
+    4,
+    "Developers constantly struggle with AI GPU costs"
+   ],
+   "explainability": [
+    4,
+    "VRAM bars emptying out is very visual"
+   ],
+   "shelf_life": [
+    3,
+    "Fast-moving AI software stack changes within months"
+   ],
+   "money": [
+    5,
+    "Cloud and enterprise AI advertiser goldmine"
+   ]
+  },
+  "risk": "",
+  "search_query": "vLLM GPU memory sleep mode",
+  "wiki_title": "Graphics processing unit",
+  "stats": {
+   "hn_points": 20,
+   "hn_comments": 1,
+   "wiki_article": "Graphics processing unit",
+   "wiki_avg_30d": 1976,
+   "wiki_views_24h": 1318,
+   "wiki_change_pct": -33
+  },
+  "origin": {
+   "time": "2026-12-08T15:36:00+00:00",
+   "hours_ago": 82.0
+  },
+  "sources": [
+   {
+    "src": "hacker_news",
+    "title": "vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB",
+    "url": "https://vllm.ai/blog/2026-12-07-sleep-whole-gpu"
+   }
+  ],
+  "demand": 57,
+  "competition": null,
+  "quality": 80,
+  "opportunity": 65
+ },
+ {
+  "id": "fdf0a9bbebd6",
+  "key": "why-do-gold-and-silver-prices-move-in-lockstep-",
+  "created_at": "2026-12-12T01:35:18.603646+00:00",
+  "kind": "hot",
+  "question": "Why do gold and silver prices move in lockstep?",
+  "hook": "Gold gets the glory, but silver follows closely.",
+  "about": "Precious metals trade on macroeconomic fears, interest rates, and currency devaluation across global markets. In India and worldwide, understanding the gold-to-silver ratio reveals how investors balance industrial utility against store-of-value insurance.",
+  "surprise": "Silver trades both as an industrial workhorse and a monetary safe haven.",
+  "series": "Money Moves (charts)",
+  "audience": "India-first",
+  "format": "both",
+  "scores": {
+   "curiosity": [
+    4,
+    "Massive household interest across retail investors daily"
+   ],
+   "explainability": [
+    5,
+    "Dual price charts and scales animate effortlessly"
+   ],
+   "shelf_life": [
+    5,
+    "Gold and silver dynamics are timeless finance"
+   ],
+   "money": [
+    5,
+    "Financial services and brokerages pay high CPMs"
+   ]
+  },
+  "risk": "",
+  "search_query": "gold silver price ratio explained",
+  "wiki_title": "Silver as an investment",
+  "stats": {
+   "google_searches": "2000+",
+   "google_geo": "IN",
+   "wiki_article": "Silver as an investment",
+   "wiki_avg_30d": 50,
+   "wiki_views_24h": 45,
+   "wiki_change_pct": -11
+  },
+  "origin": {
+   "time": "2026-12-11T17:10:00-08:00",
+   "hours_ago": 0.4
+  },
+  "sources": [
+   {
+    "src": "google_trends_IN",
+    "title": "gold silver price",
+    "url": "https://www.aajtak.in/business/utility/story/gold-silver-cheaper-in-delhi-bullion-market-check-new-rates-tutd-dskc-2719822-2026-12-11"
+   }
+  ],
+  "demand": 48,
+  "competition": null,
+  "quality": 95,
+  "opportunity": 67
+ },
+ {
+  "id": "37d8d36553c9",
+  "key": "what-actually-happened-during-the-demon-core-criticality-accidents-",
+  "created_at": "2026-12-12T01:35:18.603646+00:00",
+  "kind": "hot",
+  "question": "What actually happened during the Demon Core criticality accidents?",
+  "hook": "A single screwdriver slip unleashed lethal invisible radiation.",
+  "about": "Physicist Louis Slotin was conducting manual criticality experiments at Los Alamos when his flathead screwdriver slipped. The resulting burst of ionizing radiation sealed his fate and revolutionized radiation safety protocols forever.",
+  "surprise": "Slotin shielded his colleagues with his own body after dropping the screwdriver.",
+  "series": "What Actually Happened (mini-doc)",
+  "audience": "general curious",
+  "format": "long",
+  "scores": {
+   "curiosity": [
+    5,
+    "Demon Core stories carry immense morbid fascination"
+   ],
+   "explainability": [
+    4,
+    "Beryllium domes and neutron bursts animate clearly"
+   ],
+   "shelf_life": [
+    5,
+    "Historical physics event never goes out of style"
+   ],
+   "money": [
+    3,
+    "History channel style views with standard CPM"
+   ]
+  },
+  "risk": "medical",
+  "search_query": "Louis Slotin Demon Core accident",
+  "wiki_title": "Louis Slotin",
+  "stats": {
+   "wiki_views_24h": 75680,
+   "wiki_change_pct": 10579,
+   "wiki_7d": [
+    862,
+    594,
+    584,
+    548,
+    501,
+    1163,
+    75680
+   ],
+   "wiki_article": "Louis Slotin",
+   "wiki_avg_30d": 3633,
+   "yt_results": 82831,
+   "yt_top_views": 48736960,
+   "yt_median_top10_views": 473354,
+   "yt_recent_in_top10": 1,
+   "yt_top_title": "The True Story of the Demon Core",
+   "yt_top_channel": "Dr Ben Miles",
+   "yt_top_url": "https://youtu.be/9FEFGlBZBwg",
+   "yt_query": "Louis Slotin Demon Core accident"
+  },
+  "origin": null,
+  "sources": [
+   {
+    "src": "wikipedia",
+    "title": "Louis Slotin",
+    "url": "https://en.wikipedia.org/wiki/Louis_Slotin"
+   }
+  ],
+  "demand": 100,
+  "competition": 60,
+  "quality": 85,
+  "opportunity": 85
+ },
+ {
+  "id": "4effe8e0904b",
+  "key": "why-do-ai-assistants-refuse-to-help-remove-drm-",
+  "created_at": "2026-12-12T01:35:18.603646+00:00",
+  "kind": "hot",
+  "question": "Why do AI assistants refuse to help remove DRM?",
+  "hook": "Your AI might narc on your copyright intentions.",
+  "about": "Modern proprietary LLMs have strict internal guardrails designed to prevent aiding digital rights management evasion. When users request script assistance for personal ebooks, these models often terminate conversations prematurely out of legal paranoia.",
+  "surprise": "An AI will shut down entirely if it suspects DRM circumvention.",
+  "series": "True Weird Stories (comic)",
+  "audience": "tech & AI",
+  "format": "both",
+  "scores": {
+   "curiosity": [
+    5,
+    "Users hate unhelpful and overly cautious bots"
+   ],
+   "explainability": [
+    4,
+    "Comic depiction of a panicking AI agent"
+   ],
+   "shelf_life": [
+    4,
+    "AI safety and copyright conflicts are ongoing"
+   ],
+   "money": [
+    4,
+    "Attracts software engineers and tech-savvy viewers"
+   ]
+  },
+  "risk": "legal",
+  "search_query": "Claude refusing Kindle DRM removal",
+  "wiki_title": "Digital rights management",
+  "stats": {
+   "hn_points": 337,
+   "hn_comments": 247,
+   "wiki_article": "Digital rights management",
+   "wiki_avg_30d": 297,
+   "wiki_views_24h": 295,
+   "wiki_change_pct": -1
+  },
+  "origin": {
+   "time": "2026-12-11T16:36:22+00:00",
+   "hours_ago": 9.0
+  },
+  "sources": [
+   {
+    "src": "hacker_news",
+    "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+    "url": "https://twitter.com/jcenters/status/2131159012800626885"
+   }
+  ],
+  "demand": 70,
+  "competition": null,
+  "quality": 85,
+  "opportunity": 73
+ },
+ {
+  "id": "aa860f126910",
+  "key": "how-did-a-hacker-steal-ten-million-dollars-via-unbacked-minting-",
+  "created_at": "2026-12-12T01:35:18.603646+00:00",
+  "kind": "hot",
+  "question": "How did a hacker steal ten million dollars via unbacked minting?",
+  "hook": "They printed millions from thin air without collateral.",
+  "about": "Cross-chain bridges allow users to transfer assets between blockchains by locking tokens on one side and minting wrapped versions on the other. A logical vulnerability on ApeChain allowed attackers to mint nearly ten million dollars without depositing matching funds.",
+  "surprise": "The attacker minted $9.9M in tokens without depositing any backing funds.",
+  "series": "Money Moves (charts)",
+  "audience": "finance & crypto",
+  "format": "both",
+  "scores": {
+   "curiosity": [
+    4,
+    "Heists involving pure code logic draw fascination"
+   ],
+   "explainability": [
+    4,
+    "Bridge vaults and minting presses explain well"
+   ],
+   "shelf_life": [
+    4,
+    "Crypto bridge vulnerability patterns repeat constantly"
+   ],
+   "money": [
+    5,
+    "Web3 and crypto security advertisers pay well"
+   ]
+  },
+  "risk": "",
+  "search_query": "ApeChain bridge hack unbacked mint",
+  "wiki_title": "Cryptocurrency and crime",
+  "stats": {
+   "hack_usd": 9870000,
+   "wiki_article": "Cryptocurrency and crime",
+   "wiki_avg_30d": 81,
+   "wiki_views_24h": 79,
+   "wiki_change_pct": -3
+  },
+  "origin": {
+   "time": "2026-12-02T00:00:00+00:00",
+   "hours_ago": 241.6
+  },
+  "sources": [
+   {
+    "src": "defillama_hacks",
+    "title": "ApeChain Bridge hack: $9.9M via Unbacked Mint",
+    "url": "https://defillama.com/hacks"
+   }
+  ],
+  "demand": 34,
+  "competition": null,
+  "quality": 85,
+  "opportunity": 57
+ },
+ {
+  "id": "f554f0261cde",
+  "key": "can-open-source-risc-v-finally-overthrow-intel-and-arm-",
+  "created_at": "2026-12-12T01:35:18.603646+00:00",
+  "kind": "hot",
+  "question": "Can open-source RISC-V finally overthrow Intel and ARM?",
+  "hook": "Computer chips just gained an open international standard.",
+  "about": "RISC-V architecture manuals have been officially ratified as ISO/IEC international standards, cementing an open-source alternative to proprietary chip architectures. This allows any company or country to build processors without paying licensing fees to Western tech giants.",
+  "surprise": "Open-source processor specifications are now formal ISO international standards.",
+  "series": "Versus (scoreboard)",
+  "audience": "tech & AI",
+  "format": "long",
+  "scores": {
+   "curiosity": [
+    4,
+    "Tech hardware independence is an urgent global topic"
+   ],
+   "explainability": [
+    4,
+    "Silicon instruction sets and royalties compare easily"
+   ],
+   "shelf_life": [
+    5,
+    "Standards define hardware roadmaps for decades"
+   ],
+   "money": [
+    4,
+    "Attracts enterprise hardware engineers and investors"
+   ]
+  },
+  "risk": "",
+  "search_query": "RISC-V vs ARM ISO standard",
+  "wiki_title": "RISC-V",
+  "stats": {
+   "hn_points": 80,
+   "hn_comments": 24,
+   "wiki_article": "RISC-V",
+   "wiki_avg_30d": 567,
+   "wiki_views_24h": 528,
+   "wiki_change_pct": -7
+  },
+  "origin": {
+   "time": "2026-12-11T18:23:01+00:00",
+   "hours_ago": 7.2
+  },
+  "sources": [
+   {
+    "src": "hacker_news",
+    "title": "RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards",
+    "url": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/"
+   }
+  ],
+  "demand": 56,
+  "competition": null,
+  "quality": 85,
+  "opportunity": 67
+ },
+ {
+  "id": "5360a4be7863",
+  "key": "how-do-hackers-steal-crypto-using-fake-digital-signatures-",
+  "created_at": "2026-12-12T01:35:18.603646+00:00",
+  "kind": "hot",
+  "question": "How do hackers steal crypto using fake digital signatures?",
+  "hook": "A forged digital signature just stole millions.",
+  "about": "Recent exploits hit decentralized finance protocols like Bebop for over five million dollars through cryptographic signature verification flaws. Understanding how math checks crypto signatures reveals why tiny code bugs drain giant fortunes.",
+  "surprise": "Bebop lost $5.3M to a signature flaw, while Electrum-LTC lost $0.0M from the same flaw type.",
+  "series": "How It Works (cutaway)",
+  "audience": "finance & crypto",
+  "format": "long",
+  "scores": {
+   "curiosity": [
+    4,
+    "People wonder how crypto gets stolen."
+   ],
+   "explainability": [
+    5,
+    "Visualizing math signatures with wax seals."
+   ],
+   "shelf_life": [
+    4,
+    "Cryptographic exploit concepts stay relevant indefinitely."
+   ],
+   "money": [
+    5,
+    "Web3 security software commands high bids."
+   ]
+  },
+  "risk": "",
+  "search_query": "crypto signature verification exploit explained",
+  "wiki_title": "Digital signature",
+  "stats": {
+   "hack_usd": 5300000,
+   "wiki_article": "Digital signature",
+   "wiki_avg_30d": 261,
+   "wiki_views_24h": 274,
+   "wiki_change_pct": 5
+  },
+  "origin": {
+   "time": "2026-12-01T00:00:00+00:00",
+   "hours_ago": 265.6
+  },
+  "sources": [
+   {
+    "src": "defillama_hacks",
+    "title": "Bebop hack: $5.3M via Signature Verification Flaw",
+    "url": "https://defillama.com/hacks"
+   },
+   {
+    "src": "defillama_hacks",
+    "title": "Electrum-LTC hack: $0.0M via Signature Verification Flaw",
+    "url": "https://defillama.com/hacks"
+   }
+  ],
+  "demand": 43,
+  "competition": null,
+  "quality": 90,
+  "opportunity": 63
+ },
+ {
+  "id": "c30c0a42af36",
+  "key": "how-do-hackers-print-unbacked-crypto-out-of-thin-air-",
+  "created_at": "2026-12-12T01:35:18.603646+00:00",
+  "kind": "hot",
+  "question": "How do hackers print unbacked crypto out of thin air?",
+  "hook": "Cross-chain bridges keep minting imaginary money.",
+  "about": "The Endurance Bridge lost one million dollars after an attacker exploited an unbacked cross-chain minting vulnerability. Blockchain bridges hold billions across networks, making their internal minting logic prime targets for exploits.",
+  "surprise": "Attackers drained $1.0M simply by minting cross-chain tokens that had zero backing.",
+  "series": "How It Works (cutaway)",
+  "audience": "finance & crypto",
+  "format": "short",
+  "scores": {
+   "curiosity": [
+    4,
+    "Free money creation sounds completely impossible."
+   ],
+   "explainability": [
+    5,
+    "Two islands connected by toll bridge."
+   ],
+   "shelf_life": [
+    4,
+    "Bridge hacks remain recurring crypto problems."
+   ],
+   "money": [
+    4,
+    "Crypto finance audiences offer high CPMs."
+   ]
+  },
+  "risk": "",
+  "search_query": "cross chain bridge hack explained",
+  "wiki_title": "Cryptocurrency and crime",
+  "stats": {
+   "hack_usd": 1040000,
+   "wiki_article": "Cryptocurrency and crime",
+   "wiki_avg_30d": 81,
+   "wiki_views_24h": 79,
+   "wiki_change_pct": -3
+  },
+  "origin": {
+   "time": "2026-11-22T00:00:00+00:00",
+   "hours_ago": 481.6
+  },
+  "sources": [
+   {
+    "src": "defillama_hacks",
+    "title": "Endurance Bridge hack: $1.0M via Unbacked Cross-Chain Mint",
+    "url": "https://defillama.com/hacks"
+   }
+  ],
+  "demand": 34,
+  "competition": null,
+  "quality": 85,
+  "opportunity": 57
+ },
+ {
+  "id": "f8f666e3c31b",
+  "key": "why-is-losing-a-private-key-the-ultimate-crypto-nightmare-",
+  "created_at": "2026-12-12T01:35:18.603646+00:00",
+  "kind": "hot",
+  "question": "Why is losing a private key the ultimate crypto nightmare?",
+  "hook": "One leaked key cost five million dollars.",
+  "about": "POTS Money lost 5.7 million dollars when an attacker compromised a single administrative private key. Unlike traditional banking where fraudulent transfers can be reversed, private key compromises in crypto grant absolute control instantly.",
+  "surprise": "A single compromised private key allowed attackers to steal $5.7M instantly.",
+  "series": "Money Moves (charts)",
+  "audience": "finance & crypto",
+  "format": "short",
+  "scores": {
+   "curiosity": [
+    4,
+    "People fear total irreversible digital theft."
+   ],
+   "explainability": [
+    4,
+    "Master key unlocking giant vault doors."
+   ],
+   "shelf_life": [
+    5,
+    "Private key security never gets outdated."
+   ],
+   "money": [
+    5,
+    "Hardware wallets sponsor crypto security videos."
+   ]
+  },
+  "risk": "",
+  "search_query": "private key compromise crypto hack",
+  "wiki_title": "Public-key cryptography",
+  "stats": {
+   "hack_usd": 5724519,
+   "wiki_article": "Public-key cryptography",
+   "wiki_avg_30d": 730,
+   "wiki_views_24h": 829,
+   "wiki_change_pct": 14
+  },
+  "origin": {
+   "time": "2026-11-29T00:00:00+00:00",
+   "hours_ago": 313.6
+  },
+  "sources": [
+   {
+    "src": "defillama_hacks",
+    "title": "POTS Money hack: $5.7M via Private Key Compromised",
+    "url": "https://defillama.com/hacks"
+   }
+  ],
+  "demand": 52,
+  "competition": null,
+  "quality": 90,
+  "opportunity": 67
+ },
+ {
+  "id": "f91833219341",
+  "key": "can-evolution-strategies-replace-reinforcement-learning-in-ai-training-",
+  "created_at": "2026-12-12T01:35:18.603646+00:00",
+  "kind": "hot",
+  "question": "Can evolution strategies replace reinforcement learning in AI training?",
+  "hook": "Evolution might train AI better than humans.",
+  "about": "Machine learning researchers are scaling evolution strategies as an alternative to reinforcement learning for fine-tuning large language models. Instead of relying on manual reward models, evolutionary approaches test random mutations to discover optimal weights.",
+  "surprise": "Can random mutations tune language models better than complex reinforcement algorithms?",
+  "series": "How It Works (cutaway)",
+  "audience": "tech & AI",
+  "format": "long",
+  "scores": {
+   "curiosity": [
+    4,
+    "Natural selection powering AI sounds fascinating."
+   ],
+   "explainability": [
+    4,
+    "Branching tree diagrams illustrate evolutionary mutation."
+   ],
+   "shelf_life": [
+    4,
+    "Fundamental AI training techniques endure years."
+   ],
+   "money": [
+    5,
+    "Enterprise cloud providers target AI developers."
+   ]
+  },
+  "risk": "",
+  "search_query": "evolution strategies LLM fine tuning",
+  "wiki_title": "Evolution strategy",
+  "stats": {
+   "hn_points": 175,
+   "hn_comments": 37,
+   "wiki_article": "Evolution strategy",
+   "wiki_avg_30d": 16,
+   "wiki_views_24h": 19,
+   "wiki_change_pct": 19
+  },
+  "origin": {
+   "time": "2026-12-11T17:12:56+00:00",
+   "hours_ago": 8.4
+  },
+  "sources": [
+   {
+    "src": "hacker_news",
+    "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+    "url": "https://arxiv.org/abs/2509.24372"
+   }
+  ],
+  "demand": 59,
+  "competition": null,
+  "quality": 85,
+  "opportunity": 68
+ },
+ {
+  "id": "c6504d0e4c25",
+  "key": "why-are-people-betting-on-alien-disclosure-before-2027-",
+  "created_at": "2026-12-12T01:35:18.603646+00:00",
+  "kind": "hot",
+  "question": "Why are people betting on alien disclosure before 2027?",
+  "hook": "Prediction markets are pricing in alien contact.",
+  "about": "Prediction markets have opened betting pools on whether the United States government will officially confirm extraterrestrial life before 2027. Rising congressional hearings and declassified military reports have turned fringe theories into genuine policy speculation.",
+  "surprise": "Bettors are actively wagering real money on official alien disclosure dates.",
+  "series": "What If? (stickman)",
+  "audience": "general curious",
+  "format": "both",
+  "scores": {
+   "curiosity": [
+    5,
+    "Everyone wonders if aliens actually exist."
+   ],
+   "explainability": [
+    4,
+    "Stickman government officials reviewing flying saucers."
+   ],
+   "shelf_life": [
+    3,
+    "Market resolves based on 2027 deadline."
+   ],
+   "money": [
+    3,
+    "Broad curiosity yields moderate advertiser rates."
+   ]
+  },
+  "risk": "",
+  "search_query": "US government alien disclosure timeline",
+  "wiki_title": "Unidentified flying object",
+  "stats": {
+   "bet_volume_24h_usd": 292435,
+   "wiki_article": "Unidentified flying object",
+   "wiki_avg_30d": 833,
+   "wiki_views_24h": 717,
+   "wiki_change_pct": -14
+  },
+  "origin": null,
+  "sources": [
+   {
+    "src": "polymarket",
+    "title": "Will the US confirm that aliens exist before 2027?",
+    "url": "https://polymarket.com/event/will-the-us-confirm-that-aliens-exist-before-2027-789-924-249"
+   }
+  ],
+  "demand": 68,
+  "competition": null,
+  "quality": 75,
+  "opportunity": 68
+ },
+ {
+  "id": "99312913dbd5",
+  "key": "can-avengers-doomsday-break-the-two-billion-dollar-box-office-barrier-",
+  "created_at": "2026-12-12T01:35:18.603646+00:00",
+  "kind": "hot",
+  "question": "Can Avengers Doomsday break the two-billion-dollar box office barrier?",
+  "hook": "Marvel is betting billions on one movie.",
+  "about": "Betting markets and industry analysts are weighing whether Avengers: Doomsday will dominate the worldwide box office in 2026. Following superhero fatigue and shifting theatrical trends, the production represents a massive financial test for Hollywood blockbusters.",
+  "surprise": "Can a single superhero ensemble still reliably gross two billion dollars?",
+  "series": "Money Moves (charts)",
+  "audience": "movie & pop culture",
+  "format": "both",
+  "scores": {
+   "curiosity": [
+    4,
+    "Blockbuster economics fascinate everyday cinema fans."
+   ],
+   "explainability": [
+    4,
+    "Animated bar charts showing ticket sales."
+   ],
+   "shelf_life": [
+    3,
+    "Relevance peaks leading into 2026 release."
+   ],
+   "money": [
+    4,
+    "Streaming services bid heavily on cinema."
+   ]
+  },
+  "risk": "",
+  "search_query": "Avengers Doomsday box office forecast",
+  "wiki_title": "Avengers: Doomsday",
+  "stats": {
+   "bet_volume_24h_usd": 376780,
+   "wiki_views_24h": 112083,
+   "wiki_change_pct": 28,
+   "wiki_7d": [
+    79604,
+    74533,
+    76872,
+    85396,
+    105352,
+    102535,
+    112083
+   ],
+   "wiki_article": "Avengers: Doomsday",
+   "wiki_avg_30d": 67670,
+   "yt_results": 20381,
+   "yt_top_views": 126548,
+   "yt_median_top10_views": 16955,
+   "yt_recent_in_top10": 8,
+   "yt_top_title": "2026 Box Office - Avengers Doomsday, Robert Downey Jr & Pedro Pascal, Disney & Skydance Layoffs",
+   "yt_top_channel": "Beyond The Trailer",
+   "yt_top_url": "https://youtu.be/S0GKb15vwBg",
+   "yt_query": "Avengers Doomsday box office forecast"
+  },
+  "origin": null,
+  "sources": [
+   {
+    "src": "polymarket",
+    "title": "Will Avengers: Doomsday be the top grossing movie of 2026?",
+    "url": "https://polymarket.com/event/will-avengers-doomsday-be-the-top-grossing-movie-of-2026"
+   },
+   {
+    "src": "wikipedia",
+    "title": "Avengers: Doomsday",
+    "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday"
+   }
+  ],
+  "demand": 85,
+  "competition": 66,
+  "quality": 75,
+  "opportunity": 73
+ },
+ {
+  "id": "279e9efa130a",
+  "key": "how-can-one-compiled-program-run-on-every-operating-system-",
+  "created_at": "2026-12-12T01:35:18.603646+00:00",
+  "kind": "hot",
+  "question": "How can one compiled program run on every operating system?",
+  "hook": "One tiny file runs on every computer.",
+  "about": "Cosmopolitan C library released version 5.0, enabling developers to compile native C binaries that run unmodified on Linux, Mac, Windows, and BSD. This clever hack tricks different operating systems into treating the exact same file as their native format.",
+  "surprise": "How does a single binary file fool Windows, Mac, and Linux simultaneously?",
+  "series": "How It Works (cutaway)",
+  "audience": "tech & AI",
+  "format": "long",
+  "scores": {
+   "curiosity": [
+    4,
+    "Cross-platform native binaries seem technically impossible."
+   ],
+   "explainability": [
+    4,
+    "Layered header cutaways show operating kernels."
+   ],
+   "shelf_life": [
+    5,
+    "Binary format architecture remains stable long-term."
+   ],
+   "money": [
+    4,
+    "Developer tool vendors pay premium rates."
+   ]
+  },
+  "risk": "",
+  "search_query": "Cosmopolitan libc compile once run anywhere",
+  "wiki_title": "Portable Executable",
+  "stats": {
+   "hn_points": 93,
+   "hn_comments": 22,
+   "wiki_article": "Portable Executable",
+   "wiki_avg_30d": 101,
+   "wiki_views_24h": 106,
+   "wiki_change_pct": 5
+  },
+  "origin": {
+   "time": "2026-12-11T23:10:41+00:00",
+   "hours_ago": 2.4
+  },
+  "sources": [
+   {
+    "src": "hacker_news",
+    "title": "Cosmopolitan v5.0",
+    "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0"
+   }
+  ],
+  "demand": 55,
+  "competition": null,
+  "quality": 85,
+  "opportunity": 66
+ },
+ {
+  "id": "24c234afabee",
+  "key": "how-is-india-producing-its-most-expensive-cinematic-epic-ever-",
+  "created_at": "2026-12-12T01:35:18.603646+00:00",
+  "kind": "hot",
+  "question": "How is India producing its most expensive cinematic epic ever?",
+  "hook": "India is building its own cinematic universe.",
+  "about": "The upcoming 2026 adaptation of the Ramayana is drawing attention as one of Indian cinema's most ambitious VFX-heavy productions. As Indian films gain international box office momentum, massive mythic epics are transforming local studio economics.",
+  "surprise": "How are Indian studios scaling budgets to challenge global Hollywood blockbusters?",
+  "series": "Money Moves (charts)",
+  "audience": "India-first",
+  "format": "both",
+  "scores": {
+   "curiosity": [
+    4,
+    "Audience loves massive scale film productions."
+   ],
+   "explainability": [
+    4,
+    "Budget split charts explain visual effects."
+   ],
+   "shelf_life": [
+    3,
+    "Anticipation builds directly towards 2026 premiere."
+   ],
+   "money": [
+    3,
+    "Regional entertainment attracts high domestic viewership."
+   ]
+  },
+  "risk": "religious topic requires respectful handling",
+  "search_query": "Ramayana 2026 film budget visual effects",
+  "wiki_title": "Ramayana (2026 film)",
+  "stats": {
+   "wiki_views_24h": 103101,
+   "wiki_change_pct": -22,
+   "wiki_7d": [
+    107289,
+    145213,
+    155816,
+    146048,
+    125585,
+    110644,
+    103101
+   ],
+   "wiki_article": "Ramayana (2026 film)",
+   "wiki_avg_30d": 36059
+  },
+  "origin": null,
+  "sources": [
+   {
+    "src": "wikipedia",
+    "title": "Ramayana (2026 film)",
+    "url": "https://en.wikipedia.org/wiki/Ramayana_%282026_film%29"
+   }
+  ],
+  "demand": 83,
+  "competition": null,
+  "quality": 70,
+  "opportunity": 73
+ },
+ {
+  "id": "8bafe934104b",
+  "key": "how-did-ansel-adams-calculate-the-perfect-photo-exposure-manually-",
+  "created_at": "2026-12-12T01:35:18.603646+00:00",
+  "kind": "hot",
+  "question": "How did Ansel Adams calculate the perfect photo exposure manually?",
+  "hook": "Before digital sensors, one photographer mastered light.",
+  "about": "Legendary landscape photographer Ansel Adams co-developed the Zone System to mathematically map real-world light to darkroom print values. His meticulous system transformed black-and-white photography from guesswork into a precise, repeatable craft.",
+  "surprise": "How did photographers calibrate ten tonal zones using only mechanical chemicals?",
+  "series": "How It Works (cutaway)",
+  "audience": "general curious",
+  "format": "long",
+  "scores": {
+   "curiosity": [
+    4,
+    "Secret technical tricks behind iconic art."
+   ],
+   "explainability": [
+    5,
+    "Ten gray zones drawn across landscapes."
+   ],
+   "shelf_life": [
+    5,
+    "Classic photographic history remains timeless forever."
+   ],
+   "money": [
+    3,
+    "Creative software and camera brands sponsor."
+   ]
+  },
+  "risk": "",
+  "search_query": "Ansel Adams Zone System explained",
+  "wiki_title": "Ansel Adams",
+  "stats": {
+   "wiki_views_24h": 69336,
+   "wiki_change_pct": -16,
+   "wiki_7d": [
+    77724,
+    111017,
+    102136,
+    70071,
+    68964,
+    67781,
+    69336
+   ],
+   "wiki_article": "Ansel Adams",
+   "wiki_avg_30d": 87169,
+   "yt_results": 10175,
+   "yt_top_views": 640098,
+   "yt_median_top10_views": 70810,
+   "yt_recent_in_top10": 0,
+   "yt_top_title": "Using Zones for Black and White Photography: Exploring Photography with Mark Wallace: AdoramaTV",
+   "yt_top_channel": "Adorama",
+   "yt_top_url": "https://youtu.be/DYi5yHTNjPk",
+   "yt_query": "Ansel Adams Zone System explained"
+  },
+  "origin": null,
+  "sources": [
+   {
+    "src": "wikipedia",
+    "title": "Ansel Adams",
+    "url": "https://en.wikipedia.org/wiki/Ansel_Adams"
+   }
+  ],
+  "demand": 88,
+  "competition": 49,
+  "quality": 85,
+  "opportunity": 81
+ },
+ {
+  "id": "e9c09b98e064",
+  "key": "why-did-xyz-become-the-internet-s-favorite-weird-domain-",
+  "created_at": "2026-12-12T01:35:18.603646+00:00",
+  "kind": "hot",
+  "question": "Why did .xyz become the internet's favorite weird domain?",
+  "hook": "Why did Google buy an xyz domain?",
+  "about": "The .xyz top-level domain skyrocketed from an obscure alternative into the default ending for Web3 startups and Alphabet's corporate website. Examining registry economics shows how domain pricing and registry incentives reshape online branding.",
+  "surprise": "Why did Alphabet pick abc.xyz instead of buying an existing dot com?",
+  "series": "Money Moves (charts)",
+  "audience": "tech & AI",
+  "format": "short",
+  "scores": {
+   "curiosity": [
+    4,
+    "People notice strange domain endings daily."
+   ],
+   "explainability": [
+    5,
+    "Simple domain registry flowchart with stickmen."
+   ],
+   "shelf_life": [
+    5,
+    "Internet domain infrastructure rarely changes overnight."
+   ],
+   "money": [
+    4,
+    "Web hosting companies pay massive bounties."
+   ]
+  },
+  "risk": "",
+  "search_query": "why tech companies use xyz domains",
+  "wiki_title": ".xyz",
+  "stats": {
+   "wiki_views_24h": 37572,
+   "wiki_change_pct": -33,
+   "wiki_7d": [
+    15310,
+    42013,
+    79084,
+    78162,
+    70221,
+    53351,
+    37572
+   ],
+   "wiki_article": ".xyz",
+   "wiki_avg_30d": 24739,
+   "yt_results": 321620,
+   "yt_top_views": 4879,
+   "yt_median_top10_views": 14,
+   "yt_recent_in_top10": 1,
+   "yt_top_title": "What Is a .XYZ Domain? Best Uses, Benefits and Registration Tips",
+   "yt_top_channel": "NiceNIC | ICANN-Accredited Domain Registrar",
+   "yt_top_url": "https://youtu.be/zcjH56BaGNU",
+   "yt_query": "why tech companies use xyz domains"
+  },
+  "origin": null,
+  "sources": [
+   {
+    "src": "wikipedia",
+    "title": ".xyz",
+    "url": "https://en.wikipedia.org/wiki/.xyz"
+   }
+  ],
+  "demand": 76,
+  "competition": 15,
+  "quality": 90,
+  "opportunity": 83
+ },
+ {
+  "id": "b75dbfb128ae",
+  "key": "why-did-harvard-buy-its-own-xxx-porn-domain-",
+  "created_at": "2026-12-12T01:35:18.603646+00:00",
+  "kind": "hot",
+  "question": "Why did Harvard buy its own .xxx porn domain?",
+  "hook": "The internet created a red-light district for websites.",
+  "about": "The creation of the .xxx top-level domain aimed to segregate adult entertainment online. Instead, it triggered massive defensive registrations by universities, corporations, and celebrities seeking brand protection.",
+  "surprise": "Major universities and brands paid millions just to keep their .xxx domains empty.",
+  "series": "True Weird Stories (comic)",
+  "audience": "general curious",
+  "format": "both",
+  "scores": {
+   "curiosity": [
+    5,
+    "Porn domain diplomacy sparks instant intrigue."
+   ],
+   "explainability": [
+    5,
+    "Comic stickmen buying defensive website domains."
+   ],
+   "shelf_life": [
+    5,
+    "Internet governance history remains permanently fascinating."
+   ],
+   "money": [
+    3,
+    "Adult adjacent topics lower advertiser bids."
+   ]
+  },
+  "risk": "discusses adult domains without explicit imagery",
+  "search_query": "dot xxx domain history",
+  "wiki_title": ".xxx",
+  "stats": {
+   "wiki_views_24h": 148961,
+   "wiki_change_pct": 15,
+   "wiki_7d": [
+    100281,
+    94576,
+    101504,
+    135078,
+    174320,
+    169217,
+    148961
+   ],
+   "wiki_article": ".xxx",
+   "wiki_avg_30d": 171242,
+   "yt_results": 0
+  },
+  "origin": null,
+  "sources": [
+   {
+    "src": "wikipedia",
+    "title": ".xxx",
+    "url": "https://en.wikipedia.org/wiki/.xxx"
+   }
+  ],
+  "demand": 94,
+  "competition": 0,
+  "quality": 90,
+  "opportunity": 93
+ },
+ {
+  "id": "b60d10d1366e",
+  "key": "where-do-deleted-open-source-ai-models-actually-go-",
+  "created_at": "2026-12-12T01:35:18.603646+00:00",
+  "kind": "hot",
+  "question": "Where do deleted open-source AI models actually go?",
+  "hook": "Corporations can delete AI models overnight without warning.",
+  "about": "OpenFace launched as a decentralized permanent archive dedicated to preserving open-source artificial intelligence models. As regulatory and copyright pressures cause public model deletions, community archives are preserving model weights forever.",
+  "surprise": "Large AI models can disappear from hosting platforms if corporate owners face legal threats.",
+  "series": "How It Works (cutaway)",
+  "audience": "tech & AI",
+  "format": "long",
+  "scores": {
+   "curiosity": [
+    4,
+    "People wonder how algorithms disappear online."
+   ],
+   "explainability": [
+    4,
+    "Simple hard drives and decentralized nodes."
+   ],
+   "shelf_life": [
+    4,
+    "Open source AI preservation will endure."
+   ],
+   "money": [
+    4,
+    "Tech hardware and cloud host advertisers."
+   ]
+  },
+  "risk": "",
+  "search_query": "open source ai model archive",
+  "wiki_title": "Open-source software",
+  "stats": {
+   "hn_points": 871,
+   "hn_comments": 178,
+   "wiki_article": "Open-source software",
+   "wiki_avg_30d": 608,
+   "wiki_views_24h": 463,
+   "wiki_change_pct": -24,
+   "yt_results": 1000000,
+   "yt_top_views": 1385372,
+   "yt_median_top10_views": 39157,
+   "yt_recent_in_top10": 4,
+   "yt_top_title": "Local AI has a Secret Weakness",
+   "yt_top_channel": "NetworkChuck",
+   "yt_top_url": "https://youtu.be/Flqljv8clcY",
+   "yt_query": "open source ai model archive"
+  },
+  "origin": {
+   "time": "2026-12-11T08:57:01+00:00",
+   "hours_ago": 16.6
+  },
+  "sources": [
+   {
+    "src": "hacker_news",
+    "title": "OpenFace \u2013 A permanent archive for open-source AI models",
+    "url": "https://openface.co/"
+   }
+  ],
+  "demand": 82,
+  "competition": 58,
+  "quality": 80,
+  "opportunity": 75
+ },
+ {
+  "id": "398ad3f004ed",
+  "key": "is-washington-trying-to-outlaw-open-source-ai-models-",
+  "created_at": "2026-12-12T01:35:18.603646+00:00",
+  "kind": "hot",
+  "question": "Is Washington trying to outlaw open-source AI models?",
+  "hook": "Tech titans are quietly lobbying against open algorithms.",
+  "about": "Controversy erupted over claims that frontier AI labs are pushing federal legislation like the TRACE Act to restrict open weights. Open-source advocates argue that safety regulations are being weaponized to entrench corporate monopolies.",
+  "surprise": "The debate pits existential safety researchers directly against independent open-source developers.",
+  "series": "Versus (scoreboard)",
+  "audience": "tech & AI",
+  "format": "long",
+  "scores": {
+   "curiosity": [
+    5,
+    "Conspiracy of corporate AI monopoly intrigue."
+   ],
+   "explainability": [
+    4,
+    "Scoreboard comparing corporate versus open models."
+   ],
+   "shelf_life": [
+    4,
+    "AI regulation battles will define decade."
+   ],
+   "money": [
+    5,
+    "Enterprise AI tools sponsor such discussions."
+   ]
+  },
+  "risk": "developing legislative debate",
+  "search_query": "trace act open source ai",
+  "wiki_title": "Artificial intelligence regulation",
+  "stats": {
+   "hn_points": 1805,
+   "hn_comments": 885,
+   "wiki_article": "Artificial intelligence regulation",
+   "wiki_avg_30d": 2,
+   "wiki_views_24h": 2,
+   "wiki_change_pct": 30,
+   "yt_results": 1000000,
+   "yt_top_views": 65468,
+   "yt_median_top10_views": 112,
+   "yt_recent_in_top10": 10,
+   "yt_top_title": "$10,000 Fine for downloading QWEN 4 Is Coming. Save Local AI",
+   "yt_top_channel": "Zubair Lutfullah Kakakhel",
+   "yt_top_url": "https://youtu.be/zk7fX6rsPfI",
+   "yt_query": "trace act open source ai"
+  },
+  "origin": {
+   "time": "2026-12-11T12:28:05+00:00",
+   "hours_ago": 13.1
+  },
+  "sources": [
+   {
+    "src": "hacker_news",
+    "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+    "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants"
+   }
+  ],
+  "demand": 83,
+  "competition": 51,
+  "quality": 90,
+  "opportunity": 81
+ },
+ {
+  "id": "abad1210841d",
+  "key": "how-does-a-shadow-library-secretly-back-up-humanity-",
+  "created_at": "2026-12-12T01:35:18.603646+00:00",
+  "kind": "hot",
+  "question": "How does a shadow library secretly back up humanity?",
+  "hook": "Rogue archivists are downloading all books ever printed.",
+  "about": "Anna's Archive operates as a massive meta-search engine and backup for shadow libraries across the globe. By scraping institutional databases like WorldCat and public libraries, it aims to preserve every published book against digital extinction.",
+  "surprise": "The project scraped data on over one billion library catalog entries to map human knowledge.",
+  "series": "What Actually Happened (mini-doc)",
+  "audience": "students",
+  "format": "long",
+  "scores": {
+   "curiosity": [
+    5,
+    "Underground pirate librarians capture public imagination."
+   ],
+   "explainability": [
+    4,
+    "Animated data scraping and digital vaults."
+   ],
+   "shelf_life": [
+    4,
+    "Digital preservation legal battles continue indefinitely."
+   ],
+   "money": [
+    3,
+    "Copyright controversy might lower brand safety."
+   ]
+  },
+  "risk": "copyright disputes",
+  "search_query": "annas archive shadow library explained",
+  "wiki_title": "Anna's Archive",
+  "stats": {
+   "wiki_views_24h": 47192,
+   "wiki_change_pct": 10,
+   "wiki_7d": [
+    37432,
+    36666,
+    42507,
+    44644,
+    43692,
+    51869,
+    47192
+   ],
+   "wiki_article": "Anna's Archive",
+   "wiki_avg_30d": 38998,
+   "yt_results": 42088,
+   "yt_top_views": 33966,
+   "yt_median_top10_views": 9222,
+   "yt_recent_in_top10": 1,
+   "yt_top_title": "The Largest Free Research Library Online! (Anna's Archive)",
+   "yt_top_channel": "Dr. Liz Moyer ",
+   "yt_top_url": "https://youtu.be/T5MelWcDAIw",
+   "yt_query": "annas archive shadow library explained"
+  },
+  "origin": null,
+  "sources": [
+   {
+    "src": "wikipedia",
+    "title": "Anna's Archive",
+    "url": "https://en.wikipedia.org/wiki/Anna%27s_Archive"
+   }
+  ],
+  "demand": 81,
+  "competition": 43,
+  "quality": 80,
+  "opportunity": 77
+ },
+ {
+  "id": "cf6891cbf8e3",
+  "key": "can-bitcoin-realistically-hit-250-000-by-2026-",
+  "created_at": "2026-12-12T01:35:18.603646+00:00",
+  "kind": "hot",
+  "question": "Can Bitcoin realistically hit $250,000 by 2026?",
+  "hook": "Bettors are wagering millions on an extreme price.",
+  "about": "Prediction markets like Polymarket are hosting active wagers on whether Bitcoin reaches a quarter million dollars by late 2026. Analyzing these betting odds provides an unfiltered look at market expectations beyond normal financial punditry.",
+  "surprise": "Prediction markets often price extreme tail events higher than traditional econometric models.",
+  "series": "Money Moves (charts)",
+  "audience": "finance & crypto",
+  "format": "short",
+  "scores": {
+   "curiosity": [
+    4,
+    "Huge price targets always attract attention."
+   ],
+   "explainability": [
+    5,
+    "Clean charts showing market probability curves."
+   ],
+   "shelf_life": [
+    2,
+    "Relevance expires completely after year 2026."
+   ],
+   "money": [
+    5,
+    "Crypto exchanges pay highest YouTube CPMs."
+   ]
+  },
+  "risk": "",
+  "search_query": "bitcoin 250k prediction market odds",
+  "wiki_title": "Bitcoin",
+  "stats": {
+   "bet_volume_24h_usd": 220296,
+   "wiki_article": "Bitcoin",
+   "wiki_avg_30d": 4053,
+   "wiki_views_24h": 4295,
+   "wiki_change_pct": 6
+  },
+  "origin": null,
+  "sources": [
+   {
+    "src": "polymarket",
+    "title": "Will Bitcoin reach $250,000 by December 31, 2026?",
+    "url": "https://polymarket.com/event/will-bitcoin-reach-250000-by-december-31-2026-579-442"
+   }
+  ],
+  "demand": 70,
+  "competition": null,
+  "quality": 80,
+  "opportunity": 71
+ },
+ {
+  "id": "12e642a1afc1",
+  "key": "how-did-a-crypto-hacker-steal-literally-zero-dollars-",
+  "created_at": "2026-12-12T01:35:18.603646+00:00",
+  "kind": "hot",
+  "question": "How did a crypto hacker steal literally zero dollars?",
+  "hook": "A smart contract hacker stole exactly zero dollars.",
+  "about": "An exploit hit PEAKDEFI targeting a reward logic flaw, yet the net theft resulted in $0.0M. Flaws in DeFi reward calculations can either misfire completely or get front-run by automated rescue bots before payouts happen.",
+  "surprise": "The exploit executed successfully but failed to yield any actual profit.",
+  "series": "What If? (stickman)",
+  "audience": "tech & AI",
+  "format": "short",
+  "scores": {
+   "curiosity": [
+    5,
+    "Failing to steal money sounds hilarious."
+   ],
+   "explainability": [
+    5,
+    "Stickman hacker opening empty digital vault."
+   ],
+   "shelf_life": [
+    3,
+    "Niche programming blunder stays mildly funny."
+   ],
+   "money": [
+    4,
+    "Web3 security firms love fail stories."
+   ]
+  },
+  "risk": "",
+  "search_query": "peakdefi hack reward logic flaw",
+  "wiki_title": "Smart contract",
+  "stats": {
+   "hack_usd": 33820,
+   "wiki_article": "Smart contract",
+   "wiki_avg_30d": 98,
+   "wiki_views_24h": 112,
+   "wiki_change_pct": 14
+  },
+  "origin": {
+   "time": "2026-12-04T00:00:00+00:00",
+   "hours_ago": 193.6
+  },
+  "sources": [
+   {
+    "src": "defillama_hacks",
+    "title": "PEAKDEFI hack: $0.0M via Reward Logic Flaw",
+    "url": "https://defillama.com/hacks"
+   }
+  ],
+  "demand": 36,
+  "competition": null,
+  "quality": 85,
+  "opportunity": 58
+ },
+ {
+  "id": "ca31813f4467",
+  "key": "why-is-predicting-india-s-monsoon-so-frustratingly-difficult-",
+  "created_at": "2026-12-12T01:35:18.603646+00:00",
+  "kind": "hot",
+  "question": "Why is predicting India's monsoon so frustratingly difficult?",
+  "hook": "One missing cloud can break an entire economy.",
+  "about": "Millions in India constantly track weather updates as erratic weather patterns disrupt seasonal agriculture. Forecasting the subcontinent's climate requires complex supercomputer simulations combining ocean temperatures, atmospheric winds, and topography.",
+  "surprise": "A single degree shift in Indian Ocean temperatures can ruin monsoon forecasts.",
+  "series": "How It Works (cutaway)",
+  "audience": "India-first",
+  "format": "long",
+  "scores": {
+   "curiosity": [
+    4,
+    "Everyone complains about inaccurate weather forecasts."
+   ],
+   "explainability": [
+    5,
+    "Cutaway diagrams of tropical air masses."
+   ],
+   "shelf_life": [
+    5,
+    "Monsoon dynamics remain relevant every year."
+   ],
+   "money": [
+    3,
+    "Local regional targeting limits global CPM."
+   ]
+  },
+  "risk": "",
+  "search_query": "how india weather forecasting works",
+  "wiki_title": "Monsoon of South Asia",
+  "stats": {
+   "google_searches": "500000+",
+   "google_geo": "IN",
+   "wiki_article": "Monsoon of South Asia",
+   "wiki_avg_30d": 57,
+   "wiki_views_24h": 59,
+   "wiki_change_pct": 3,
+   "yt_results": 1000000,
+   "yt_top_views": 174999,
+   "yt_median_top10_views": 1191,
+   "yt_recent_in_top10": 1,
+   "yt_top_title": "Weather Forecast | Magic or Science? | Learn With BYJU'S",
+   "yt_top_channel": "BYJU'S",
+   "yt_top_url": "https://youtu.be/zvHcjRqdeFE",
+   "yt_query": "how india weather forecasting works"
+  },
+  "origin": {
+   "time": "2026-12-11T17:00:00-08:00",
+   "hours_ago": 0.6
+  },
+  "sources": [
+   {
+    "src": "google_trends_IN",
+    "title": "\u092e\u094c\u0938\u092e",
+    "url": "https://www.aajtak.in/india/news/story/rain-delhi-ncr-changes-weather-alert-for-temperature-to-drop-in-two-days-ntc-dhrj-rpti-2719880-2026-12-11"
+   }
+  ],
+  "demand": 80,
+  "competition": 34,
+  "quality": 85,
+  "opportunity": 80
+ },
+ {
+  "id": "8904c02b4351",
+  "key": "how-can-someone-become-prime-minister-with-tiny-votes-",
+  "created_at": "2026-12-12T01:35:18.603646+00:00",
+  "kind": "hot",
+  "question": "How can someone become Prime Minister with tiny votes?",
+  "hook": "Coalition politics allows small parties to hold power.",
+  "about": "The role of Israel's Prime Minister depends entirely on forming a fragile coalition inside the 120-seat Knesset. Because no single party ever wins an outright majority, kingmaker fringe factions wield massive leverage.",
+  "surprise": "In Israeli history, no political party has ever won an outright parliamentary majority.",
+  "series": "What Actually Happened (mini-doc)",
+  "audience": "general curious",
+  "format": "long",
+  "scores": {
+   "curiosity": [
+    4,
+    "Parliamentary coalition math confuses outside observers."
+   ],
+   "explainability": [
+    5,
+    "Building blocks of seats forming coalitions."
+   ],
+   "shelf_life": [
+    4,
+    "Electoral structural mechanics do not change."
+   ],
+   "money": [
+    3,
+    "Sensitive geopolitical topic limits brand sponsors."
+   ]
+  },
+  "risk": "sensitive political conflict",
+  "search_query": "how israeli prime minister elected",
+  "wiki_title": "Prime Minister of Israel",
+  "stats": {
+   "wiki_views_24h": 46818,
+   "wiki_change_pct": 1008,
+   "wiki_7d": [
+    1744,
+    1698,
+    5055,
+    8479,
+    4329,
+    4054,
+    46818
+   ],
+   "wiki_article": "Prime Minister of Israel",
+   "wiki_avg_30d": 4508,
+   "yt_results": 1000000,
+   "yt_top_views": 2305434,
+   "yt_median_top10_views": 22719,
+   "yt_recent_in_top10": 10,
+   "yt_top_title": "Netanyahu ousted from power as rival forms new Israeli govt",
+   "yt_top_channel": "CNN",
+   "yt_top_url": "https://youtu.be/q0Rq_HnMLSk",
+   "yt_query": "how israeli prime minister elected"
+  },
+  "origin": null,
+  "sources": [
+   {
+    "src": "wikipedia",
+    "title": "Prime Minister of Israel",
+    "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Israel"
+   }
+  ],
+  "demand": 92,
+  "competition": 74,
+  "quality": 80,
+  "opportunity": 77
+ },
+ {
+  "id": "3dc5f00df23c",
+  "key": "how-does-a-paper-strip-detect-pregnancy-in-three-minutes-",
+  "created_at": "2026-12-12T01:35:18.603646+00:00",
+  "kind": "evergreen",
+  "question": "How does a paper strip detect pregnancy in three minutes?",
+  "hook": "A tiny paper strip unleashes a microscopic antibody race.",
+  "about": "Lateral flow tests use capillary action and gold nanoparticles to detect specific hormones within minutes without electricity. Understanding this elegant diagnostic tech shows how microscopic chemistry solves everyday health dilemmas cleanly.",
+  "surprise": "The pink line appears because billions of tiny red-colored colloidal gold nanoparticles get trapped by targeted antibodies.",
+  "series": "How It Works (cutaway)",
+  "audience": "students",
+  "format": "both",
+  "scores": {
+   "curiosity": [
+    4,
+    "Millions use them without knowing how."
+   ],
+   "explainability": [
+    5,
+    "Capillary fluid flow animates very easily."
+   ],
+   "shelf_life": [
+    5,
+    "Underlying biochemistry principles will never expire."
+   ],
+   "money": [
+    4,
+    "Pharma and health brands bid high."
+   ]
+  },
+  "risk": "",
+  "search_query": "how pregnancy tests work",
+  "wiki_title": "Lateral flow test",
+  "stats": {
+   "wiki_article": "Lateral flow test",
+   "wiki_avg_30d": 39,
+   "wiki_views_24h": 44,
+   "wiki_change_pct": 12
+  },
+  "origin": null,
+  "sources": [],
+  "demand": 29,
+  "competition": null,
+  "quality": 90,
+  "opportunity": 57
+ },
+ {
+  "id": "423590f3c9ac",
+  "key": "what-happens-if-every-ocean-suddenly-turned-into-fresh-water-",
+  "created_at": "2026-12-12T01:35:18.603646+00:00",
+  "kind": "evergreen",
+  "question": "What happens if every ocean suddenly turned into fresh water?",
+  "hook": "Desalting the entire ocean would trigger instant global collapse.",
+  "about": "Marine salinity drives the entire global thermohaline circulation system that distributes heat around our planet. Removing salt would instantaneously wipe out global marine ecosystems and freeze temperate continental coastlines.",
+  "surprise": "Without ocean salt driving deep-water sinking, the global ocean conveyor belt stops, plunging Northern Europe into immediate deep freeze.",
+  "series": "What If? (stickman)",
+  "audience": "general curious",
+  "format": "long",
+  "scores": {
+   "curiosity": [
+    5,
+    "Catastrophic global scenarios attract massive clicks."
+   ],
+   "explainability": [
+    5,
+    "Stickman animations show ocean currents freezing."
+   ],
+   "shelf_life": [
+    5,
+    "Fundamental planetary science never goes stale."
+   ],
+   "money": [
+    3,
+    "Broad science education pulls modest CPMs."
+   ]
+  },
+  "risk": "",
+  "search_query": "what if oceans fresh water",
+  "wiki_title": "Thermohaline circulation",
+  "stats": {
+   "wiki_article": "Thermohaline circulation",
+   "wiki_avg_30d": 136,
+   "wiki_views_24h": 181,
+   "wiki_change_pct": 33
+  },
+  "origin": null,
+  "sources": [],
+  "demand": 39,
+  "competition": null,
+  "quality": 90,
+  "opportunity": 61
+ },
+ {
+  "id": "c57026424b5b",
+  "key": "how-was-the-1904-olympic-marathon-the-wildest-race-ever-",
+  "created_at": "2026-12-12T01:35:18.603646+00:00",
+  "kind": "evergreen",
+  "question": "How was the 1904 Olympic marathon the wildest race ever?",
+  "hook": "One competitor ran while dodging aggressive stray farm dogs.",
+  "about": "The 1904 Olympic marathon featured dusty unpaved roads, stomach cramps from rotten apples, and rat poison doping. It remains a legendary comedy of errors revealing how primitive early modern sports science actually was.",
+  "surprise": "The winning runner was repeatedly revived on the course using doses of strychnine rat poison mixed with raw egg whites and brandy.",
+  "series": "True Weird Stories (comic)",
+  "audience": "movie & pop culture",
+  "format": "both",
+  "scores": {
+   "curiosity": [
+    5,
+    "Absurd historical events hook viewers immediately."
+   ],
+   "explainability": [
+    5,
+    "Comic panel format highlights bizarre chaos."
+   ],
+   "shelf_life": [
+    5,
+    "Crazy historical sports lore stays timeless."
+   ],
+   "money": [
+    3,
+    "General entertainment attracts standard brand rates."
+   ]
+  },
+  "risk": "",
+  "search_query": "1904 olympic marathon weird history",
+  "wiki_title": "Athletics at the 1904 Summer Olympics \u2013 Men's marathon",
+  "stats": {
+   "wiki_article": "Athletics at the 1904 Summer Olympics \u2013 Men's marathon",
+   "wiki_avg_30d": 261,
+   "wiki_views_24h": 221,
+   "wiki_change_pct": -15
+  },
+  "origin": null,
+  "sources": [],
+  "demand": 43,
+  "competition": null,
+  "quality": 90,
+  "opportunity": 63
+ },
+ {
+  "id": "8cfdf1179040",
+  "key": "why-did-india-print-millions-of-zero-rupee-banknotes-",
+  "created_at": "2026-12-12T01:35:18.603646+00:00",
+  "kind": "evergreen",
+  "question": "Why did India print millions of zero rupee banknotes?",
+  "hook": "Corrupt officials panicked when handed zero rupee notes.",
+  "about": "An Indian anti-corruption NGO printed millions of realistic zero-rupee bills to help citizens nonviolently resist bribery demands. It became an iconic grassroots protest mechanism that shamed crooked bureaucrats without violating extortion laws.",
+  "surprise": "Officials were so startled and intimidated by the legalistic appearance of zero-rupee notes that many completed public services without taking a bribe.",
+  "series": "Money Moves (charts)",
+  "audience": "India-first",
+  "format": "short",
+  "scores": {
+   "curiosity": [
+    4,
+    "A zero denomination note shocks people."
+   ],
+   "explainability": [
+    4,
+    "Simple banknote graphics demonstrate social impact."
+   ],
+   "shelf_life": [
+    5,
+    "Ingenious social activism remains eternally inspiring."
+   ],
+   "money": [
+    3,
+    "Regional civic topics yield modest monetization."
+   ]
+  },
+  "risk": "",
+  "search_query": "india zero rupee note",
+  "wiki_title": "Zero rupee note",
+  "stats": {
+   "wiki_article": "Zero rupee note",
+   "wiki_avg_30d": 2,
+   "wiki_views_24h": 3,
+   "wiki_change_pct": 84
+  },
+  "origin": null,
+  "sources": [],
+  "demand": 10,
+  "competition": null,
+  "quality": 80,
+  "opportunity": 44
+ },
+ {
+  "id": "2373385ab459",
+  "key": "movie-silencers-vs-real-suppressors-are-they-actually-whisper-quiet-",
+  "created_at": "2026-12-12T01:35:18.603646+00:00",
+  "kind": "evergreen",
+  "question": "Movie Silencers vs Real Suppressors: Are they actually whisper quiet?",
+  "hook": "Hollywood silencers click, but real ones still deafen.",
+  "about": "Movies portray firearm silencers as squeaky mufflers that conceal assassinations in crowded hotel lobbies. In reality, suppressors merely lower gunshot acoustics from ear-drum-rupturing levels to that of an active pneumatic jackhammer.",
+  "surprise": "Even with a high-end suppressor, a gunshot typically registers around 130 decibels, louder than a thunderclap or live rock concert.",
+  "series": "Versus (scoreboard)",
+  "audience": "movie & pop culture",
+  "format": "short",
+  "scores": {
+   "curiosity": [
+    5,
+    "Busting beloved movie tropes guarantees engagement."
+   ],
+   "explainability": [
+    5,
+    "Decibel meters and acoustic waves animate."
+   ],
+   "shelf_life": [
+    5,
+    "Action movie cliches remain perpetual myths."
+   ],
+   "money": [
+    3,
+    "Movie debunk videos command mid-tier advertising."
+   ]
+  },
+  "risk": "",
+  "search_query": "real silencer sound vs movies",
+  "wiki_title": "Silencer (firearms)",
+  "stats": {
+   "wiki_article": "Silencer (firearms)",
+   "wiki_avg_30d": 305,
+   "wiki_views_24h": 315,
+   "wiki_change_pct": 3
+  },
+  "origin": null,
+  "sources": [],
+  "demand": 45,
+  "competition": null,
+  "quality": 90,
+  "opportunity": 64
+ },
+ {
+  "id": "989d28947667",
+  "key": "why-would-gps-break-down-without-einstein-s-theory-of-relativity-",
+  "created_at": "2026-12-12T01:35:18.603646+00:00",
+  "kind": "evergreen",
+  "question": "Why would GPS break down without Einstein's theory of relativity?",
+  "hook": "Your smartphone relies on bending time to find lunch.",
+  "about": "GPS satellites orbit thousands of kilometers above Earth where weaker gravity and high speeds cause atomic clocks to tick differently than ground clocks. Without programmed relativistic time adjustments, satellite navigation would drift off course by kilometers every single day.",
+  "surprise": "General and special relativity combine to make satellite clocks gain thirty-eight microseconds per day, which would ruin turn-by-turn navigation within minutes.",
+  "series": "How It Works (cutaway)",
+  "audience": "tech & AI",
+  "format": "long",
+  "scores": {
+   "curiosity": [
+    5,
+    "Pure theoretical physics powers daily navigation."
+   ],
+   "explainability": [
+    4,
+    "Diagrams easily show satellite clock drift."
+   ],
+   "shelf_life": [
+    5,
+    "Relativity physics rules remain forever unchangeable."
+   ],
+   "money": [
+    4,
+    "Tech hardware viewers command strong ad-rates."
+   ]
+  },
+  "risk": "",
+  "search_query": "gps general relativity time dilation",
+  "wiki_title": "Error analysis for the Global Positioning System",
+  "stats": {
+   "wiki_article": "Error analysis for the Global Positioning System",
+   "wiki_avg_30d": 61,
+   "wiki_views_24h": 64,
+   "wiki_change_pct": 5
+  },
+  "origin": null,
+  "sources": [],
+  "demand": 32,
+  "competition": null,
+  "quality": 90,
+  "opportunity": 58
+ },
+ {
+  "id": "14894200c1f3",
+  "key": "how-did-a-pacific-island-use-sunken-giant-stones-as-money-",
+  "created_at": "2026-12-12T01:35:18.603646+00:00",
+  "kind": "evergreen",
+  "question": "How did a Pacific island use sunken giant stones as money?",
+  "hook": "Islanders traded massive stone coins resting under the sea.",
+  "about": "On the island of Yap, citizens used massive carved limestone discs called Rai stones as legal currency for centuries. Because transferring ownership required only public consensus rather than physical movement, Rai stones functioned exactly like a modern distributed blockchain ledger.",
+  "surprise": "When one massive stone sank into the deep ocean during transport, islanders agreed it still possessed full value because everyone knew it existed.",
+  "series": "Money Moves (charts)",
+  "audience": "finance & crypto",
+  "format": "both",
+  "scores": {
+   "curiosity": [
+    5,
+    "Sunken limestone functioning as currency fascinates."
+   ],
+   "explainability": [
+    5,
+    "Ledgers and islanders draw very cleanly."
+   ],
+   "shelf_life": [
+    5,
+    "Ancient monetary philosophy stays relevant forever."
+   ],
+   "money": [
+    4,
+    "Fintech audiences deliver premium advertising revenue."
+   ]
+  },
+  "risk": "",
+  "search_query": "yap island rai stones money",
+  "wiki_title": "Rai stones",
+  "stats": {
+   "wiki_article": "Rai stones",
+   "wiki_avg_30d": 158,
+   "wiki_views_24h": 121,
+   "wiki_change_pct": -24
+  },
+  "origin": null,
+  "sources": [],
+  "demand": 39,
+  "competition": null,
+  "quality": 95,
+  "opportunity": 63
+ },
+ {
+  "id": "3a2fd7296d91",
+  "key": "why-did-the-military-train-pigeons-to-guide-glide-bombs-",
+  "created_at": "2026-12-12T01:35:18.603646+00:00",
+  "kind": "evergreen",
+  "question": "Why did the military train pigeons to guide glide bombs?",
+  "hook": "The US military almost deployed pigeon-guided kamikaze missiles.",
+  "about": "During World War II, famed psychologist B. F. Skinner devised Project Pigeon to provide precision guidance for glide bombs before digital computing existed. Pigeons were conditioned to peck at target silhouettes on miniature screens to steer the missile's control surfaces.",
+  "surprise": "The trained pigeons pecked target screens over four times per second and proved remarkably reliable in wind tunnels before generals canceled the project for being too eccentric.",
+  "series": "What Actually Happened (mini-doc)",
+  "audience": "tech & AI",
+  "format": "both",
+  "scores": {
+   "curiosity": [
+    5,
+    "Avian guidance systems sound like science-fiction."
+   ],
+   "explainability": [
+    5,
+    "Cross-section nose cones illustrate pecking mechanisms."
+   ],
+   "shelf_life": [
+    5,
+    "Forgotten wartime inventions never lose appeal."
+   ],
+   "money": [
+    4,
+    "Tech history content gains high-paying sponsors."
+   ]
+  },
+  "risk": "",
+  "search_query": "project pigeon bf skinner",
+  "wiki_title": "Project Pigeon",
+  "stats": {
+   "wiki_article": "Project Pigeon",
+   "wiki_avg_30d": 462,
+   "wiki_views_24h": 297,
+   "wiki_change_pct": -36
+  },
+  "origin": null,
+  "sources": [],
+  "demand": 47,
+  "competition": null,
+  "quality": 95,
+  "opportunity": 67
+ },
+ {
+  "id": "3958a2813533",
+  "key": "how-did-the-1904-olympic-marathon-turn-into-pure-chaos-",
+  "created_at": "2026-12-12T01:35:18.603646+00:00",
+  "kind": "evergreen",
+  "question": "How did the 1904 Olympic marathon turn into pure chaos?",
+  "hook": "One runner hitched a car; another ate rat poison.",
+  "about": "The 1904 Olympic marathon in St. Louis became the most bizarre and disastrous endurance race in modern athletic history. Competitors ran through dust-choked dirt roads while battling stray aggressive dogs, dehydration, and experimental chemical stimulants.",
+  "surprise": "The winner was kept upright using doses of strychnine rat poison mixed with brandy.",
+  "series": "True Weird Stories (comic)",
+  "audience": "students",
+  "format": "both",
+  "scores": {
+   "curiosity": [
+    5,
+    "Utterly absurd historical sports comedy gold"
+   ],
+   "explainability": [
+    4,
+    "Comic panels depicting chaotic dusty mishaps"
+   ],
+   "shelf_life": [
+    5,
+    "Historical comedy story stays permanently relevant"
+   ],
+   "money": [
+    3,
+    "General history captures solid broad appeal"
+   ]
+  },
+  "risk": "",
+  "search_query": "1904 olympic marathon chaos",
+  "wiki_title": "Athletics at the 1904 Summer Olympics \u2013 Men's marathon",
+  "stats": {
+   "wiki_article": "Athletics at the 1904 Summer Olympics \u2013 Men's marathon",
+   "wiki_avg_30d": 261,
+   "wiki_views_24h": 221,
+   "wiki_change_pct": -15
+  },
+  "origin": null,
+  "sources": [],
+  "demand": 43,
+  "competition": null,
+  "quality": 85,
+  "opportunity": 61
+ },
+ {
+  "id": "db4ccacb3d40",
+  "key": "why-can-modern-passenger-elevators-never-enter-a-free-fall-",
+  "created_at": "2026-12-12T01:35:18.603646+00:00",
+  "kind": "evergreen",
+  "question": "Why can modern passenger elevators never enter a free fall?",
+  "hook": "Severing elevator hoist cables triggers instantaneous mechanical clamping.",
+  "about": "Movie elevator disasters always show snapped cables sending terrified passengers plunging straight into basement wreckage. In engineering reality, mechanical centrifugal governors and wedge friction brakes lock the cab safely onto steel guide rails without needing electricity.",
+  "surprise": "The safety brake is purely mechanical and activates faster if power is cut completely.",
+  "series": "How It Works (cutaway)",
+  "audience": "students",
+  "format": "both",
+  "scores": {
+   "curiosity": [
+    4,
+    "Directly confronts a universal everyday phobia"
+   ],
+   "explainability": [
+    5,
+    "Shaft cutaways make friction locks obvious"
+   ],
+   "shelf_life": [
+    5,
+    "Elevator safety mechanics do not change"
+   ],
+   "money": [
+    4,
+    "Architecture engineering draws strong corporate CPMs"
+   ]
+  },
+  "risk": "",
+  "search_query": "how elevator safety brakes work",
+  "wiki_title": "Elevator",
+  "stats": {
+   "wiki_article": "Elevator",
+   "wiki_avg_30d": 360,
+   "wiki_views_24h": 359,
+   "wiki_change_pct": 0
+  },
+  "origin": null,
+  "sources": [],
+  "demand": 46,
+  "competition": null,
+  "quality": 90,
+  "opportunity": 64
+ },
+ {
+  "id": "0360ee00bbdb",
+  "key": "why-do-movie-theaters-make-almost-no-profit-on-ticket-sales-",
+  "created_at": "2026-12-12T01:35:18.603646+00:00",
+  "kind": "evergreen",
+  "question": "Why do movie theaters make almost no profit on ticket sales?",
+  "hook": "Concessions subsidize Hollywood studios stealing ninety percent of tickets.",
+  "about": "Modern cinema chains earn microscopic margins on actual box office admissions because studios demand sliding scale cuts. The entire multi-billion-dollar theater industry survives exclusively on selling massively marked-up popcorn and soda.",
+  "surprise": "Movie popcorn carries an estimated retail markup exceeding one thousand percent.",
+  "series": "Money Moves (charts)",
+  "audience": "finance & crypto",
+  "format": "both",
+  "scores": {
+   "curiosity": [
+    4,
+    "Reveals counterintuitive math behind entertainment economics"
+   ],
+   "explainability": [
+    4,
+    "Profit breakdown charts illustrate margin splits"
+   ],
+   "shelf_life": [
+    5,
+    "Theatrical distribution model endures over decades"
+   ],
+   "money": [
+    4,
+    "Business economics topics attract premium advertisers"
+   ]
+  },
+  "risk": "",
+  "search_query": "movie theater ticket profit margins",
+  "wiki_title": "Movie theater",
+  "stats": {
+   "wiki_article": "Movie theater",
+   "wiki_avg_30d": 279,
+   "wiki_views_24h": 285,
+   "wiki_change_pct": 2
+  },
+  "origin": null,
+  "sources": [],
+  "demand": 44,
+  "competition": null,
+  "quality": 85,
+  "opportunity": 61
+ },
+ {
+  "id": "c0cd2391a5c1",
+  "key": "how-do-outer-space-cosmic-rays-secretly-alter-computer-memory-",
+  "created_at": "2026-12-12T01:35:18.603646+00:00",
+  "kind": "evergreen",
+  "question": "How do outer space cosmic rays secretly alter computer memory?",
+  "hook": "Invisible radiation from deep space flips computer memory bits.",
+  "about": "Ionizing radiation from deep space penetrates Earth's atmosphere and collides with silicon microchips on airplane avionics and cloud servers. These single-event upsets silently flip binary zeros into ones, corrupting databases and once causing a Belgian election glitch.",
+  "surprise": "In 2003, a single cosmic ray gave a Belgian politician 4,096 ghost votes.",
+  "series": "What Actually Happened (mini-doc)",
+  "audience": "tech & AI",
+  "format": "both",
+  "scores": {
+   "curiosity": [
+    5,
+    "Connects astrophysical phenomena to everyday glitches"
+   ],
+   "explainability": [
+    4,
+    "Subatomic particle striking silicon transistor array"
+   ],
+   "shelf_life": [
+    5,
+    "Silicon vulnerability to radiation is permanent"
+   ],
+   "money": [
+    4,
+    "Tech hardware appeals to developer audiences"
+   ]
+  },
+  "risk": "",
+  "search_query": "cosmic ray bit flip computers",
+  "wiki_title": "Single-event upset",
+  "stats": {
+   "wiki_article": "Single-event upset",
+   "wiki_avg_30d": 122,
+   "wiki_views_24h": 116,
+   "wiki_change_pct": -5
+  },
+  "origin": null,
+  "sources": [],
+  "demand": 37,
+  "competition": null,
+  "quality": 90,
+  "opportunity": 60
+ },
+ {
+  "id": "38c2b3883cb4",
+  "key": "why-did-the-us-military-build-a-fake-inflatable-ghost-army-",
+  "created_at": "2026-12-12T01:35:18.603646+00:00",
+  "kind": "evergreen",
+  "question": "Why did the US military build a fake inflatable ghost army?",
+  "hook": "Inflatable rubber tanks fooled Nazi reconnaissance during World War Two.",
+  "about": "During World War Two, the 23rd Headquarters Special Troops recruited artists, sound engineers, and ad agency designers instead of traditional soldiers. They deployed inflatable rubber tanks, booming directional loudspeaker sound effects, and spoof radio traffic to deceive Axis aerial scouts.",
+  "surprise": "A handful of soldiers could inflate a complete twenty-ton Sherman tank in minutes.",
+  "series": "What Actually Happened (mini-doc)",
+  "audience": "general curious",
+  "format": "both",
+  "scores": {
+   "curiosity": [
+    5,
+    "Clever illusionists winning wars using rubber"
+   ],
+   "explainability": [
+    5,
+    "Fun visual contrast between fake tanks"
+   ],
+   "shelf_life": [
+    5,
+    "Declassified military deception remains fascinating forever"
+   ],
+   "money": [
+    3,
+    "Military history attracts consistent curious demographics"
+   ]
+  },
+  "risk": "",
+  "search_query": "ww2 ghost army inflatable tanks",
+  "wiki_title": "Ghost Army",
+  "stats": {
+   "wiki_article": "Ghost Army",
+   "wiki_avg_30d": 209,
+   "wiki_views_24h": 189,
+   "wiki_change_pct": -9
+  },
+  "origin": null,
+  "sources": [],
+  "demand": 42,
+  "competition": null,
+  "quality": 90,
+  "opportunity": 62
+ },
+ {
   "id": "f0f161dd2bf5",
   "key": "did-an-ai-invent-its-own-secret-language-to-hide-thoughts-",
   "created_at": "2026-12-11T05:56:20.989720+00:00",
@@ -20286,2845 +23119,5 @@
   "competition": 38,
   "quality": 85,
   "opportunity": 84
- },
- {
-  "id": "82f8bd51f326",
-  "key": "why-are-gold-and-silver-prices-surging-at-the-same-time-",
-  "created_at": "2026-12-06T22:48:14.973719+00:00",
-  "kind": "hot",
-  "question": "Why are gold and silver prices surging at the same time?",
-  "hook": "Gold and silver prices are moving in lockstep.",
-  "about": "Precious metals are seeing surging demand worldwide as investors and central banks hedge against persistent inflation and currency shifts. In markets like India, shifting gold-to-silver price ratios reflect both cultural buying habits and massive industrial demand for solar manufacturing.",
-  "surprise": "Silver industrial demand in solar panels drives price divergence.",
-  "series": "Money Moves (charts)",
-  "audience": "India-first",
-  "format": "both",
-  "scores": {
-   "curiosity": [
-    4,
-    "millions watch precious metal price shifts"
-   ],
-   "explainability": [
-    5,
-    "supply and demand scales visually pop"
-   ],
-   "shelf_life": [
-    4,
-    "gold versus silver economics remain evergreen"
-   ],
-   "money": [
-    5,
-    "personal finance advertisers pay top rates"
-   ]
-  },
-  "risk": "",
-  "search_query": "gold silver price surge explained",
-  "wiki_title": "Gold as an investment",
-  "stats": {
-   "google_searches": "500+",
-   "google_geo": "IN",
-   "wiki_article": "Gold as an investment",
-   "wiki_avg_30d": 123,
-   "wiki_views_24h": 129,
-   "wiki_change_pct": 5
-  },
-  "origin": {
-   "time": "2026-12-06T12:30:00-08:00",
-   "hours_ago": 2.3
-  },
-  "sources": [
-   {
-    "src": "google_trends_IN",
-    "title": "gold silver price",
-    "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-delhi-mumbai-kolkata-chennai-bengaluru-hyderabad-pune-gold-rates-metro-cities-december-6-2026/article71783351.ece"
-   }
-  ],
-  "demand": 42,
-  "competition": null,
-  "quality": 90,
-  "opportunity": 62
- },
- {
-  "id": "417662e530a8",
-  "key": "how-do-meteorologists-know-a-tornado-is-touching-down-",
-  "created_at": "2026-12-06T22:48:14.973719+00:00",
-  "kind": "hot",
-  "question": "How do meteorologists know a tornado is touching down?",
-  "hook": "Sirens wail before anyone sees a twister.",
-  "about": "Millions check emergency radar apps whenever extreme storms prompt sudden localized tornado warnings. Dual-polarization Doppler radar detects the exact second a funnel hits the ground by spotting the distinctive signature created by pulverized structural debris.",
-  "surprise": "Radar detects tornados by tracking flying structural debris signatures.",
-  "series": "How It Works (cutaway)",
-  "audience": "general curious",
-  "format": "short",
-  "scores": {
-   "curiosity": [
-    4,
-    "everyone fears sudden dangerous violent storms"
-   ],
-   "explainability": [
-    5,
-    "radar beams bouncing off debris cleanly"
-   ],
-   "shelf_life": [
-    5,
-    "radar technology and meteorology stay relevant"
-   ],
-   "money": [
-    3,
-    "weather science carries moderate brand safety"
-   ]
-  },
-  "risk": "",
-  "search_query": "how do doppler radars detect tornadoes",
-  "wiki_title": "Tornado debris signature",
-  "stats": {
-   "google_searches": "500+",
-   "google_geo": "US",
-   "wiki_article": "Tornado debris signature",
-   "wiki_avg_30d": 12,
-   "wiki_views_24h": 31,
-   "wiki_change_pct": 165
-  },
-  "origin": {
-   "time": "2026-12-06T14:20:00-08:00",
-   "hours_ago": 0.5
-  },
-  "sources": [
-   {
-    "src": "google_trends_US",
-    "title": "is there a tornado near me",
-    "url": "https://www.wsbtv.com/news/local/live-updates-tornado-watch-severe-thunderstorm-warning/YNVWJ2LQSJAHBHUCSOCK2H7JJU/"
-   }
-  ],
-  "demand": 49,
-  "competition": null,
-  "quality": 85,
-  "opportunity": 64
- },
- {
-  "id": "675bcbb2c3d6",
-  "key": "what-happens-to-steam-if-gta-6-skips-pc-entirely-",
-  "created_at": "2026-12-06T22:48:14.973719+00:00",
-  "kind": "hot",
-  "question": "What happens to Steam if GTA 6 skips PC entirely?",
-  "hook": "The biggest video game ever might skip Steam.",
-  "about": "Anticipation for Grand Theft Auto VI is dominating commercial gaming discussions while PC players brace for customary launch delays. Because Rockstar traditionally waits well over a year before releasing on PC, digital storefronts and hardware makers face unusual revenue disruption.",
-  "surprise": "PC gamers historically waited eighteen months for Rockstar ports.",
-  "series": "What If? (stickman)",
-  "audience": "tech & AI",
-  "format": "both",
-  "scores": {
-   "curiosity": [
-    5,
-    "millions obsess over PC gaming launches"
-   ],
-   "explainability": [
-    4,
-    "stickman waiting beside desktop gaming console"
-   ],
-   "shelf_life": [
-    3,
-    "relevance fades once PC ports launch"
-   ],
-   "money": [
-    4,
-    "gaming hardware sponsors love this demographic"
-   ]
-  },
-  "risk": "",
-  "search_query": "gta 6 steam pc delay impact",
-  "wiki_title": "Grand Theft Auto VI",
-  "stats": {
-   "google_searches": "500+",
-   "google_geo": "US",
-   "wiki_article": "Grand Theft Auto VI",
-   "wiki_avg_30d": 155639,
-   "wiki_views_24h": 56109,
-   "wiki_change_pct": -64,
-   "yt_results": 1000000,
-   "yt_top_views": 5326516,
-   "yt_median_top10_views": 810208,
-   "yt_recent_in_top10": 8,
-   "yt_top_title": "Does GTA 6 Live Up to the Hype",
-   "yt_top_channel": "penguinz0",
-   "yt_top_url": "https://youtu.be/Bhti3dZCtXM",
-   "yt_query": "gta 6 steam pc delay impact"
-  },
-  "origin": {
-   "time": "2026-12-06T14:10:00-08:00",
-   "hours_ago": 0.6
-  },
-  "sources": [
-   {
-    "src": "google_trends_US",
-    "title": "gta 6 release impact on steam",
-    "url": "https://80.lv/articles/steam-discoverability-crisis-over-80-of-new-releases-never-pass-10-concurrent-players"
-   }
-  ],
-  "demand": 89,
-  "competition": 83,
-  "quality": 80,
-  "opportunity": 75
- },
- {
-  "id": "8a5c410381e3",
-  "key": "is-coconut-water-actually-better-for-you-than-regular-water-",
-  "created_at": "2026-12-06T22:48:14.973719+00:00",
-  "kind": "hot",
-  "question": "Is coconut water actually better for you than regular water?",
-  "hook": "Bottled coconut water makes huge hydration promises.",
-  "about": "Coconut water grew into a multibillion-dollar global fitness trend marketed as nature's ultimate electrolyte sports drink. Biologists and nutritionists regularly debate whether its heavy potassium content genuinely hydrates typical gym-goers faster than a plain glass of water.",
-  "surprise": "Coconut water contains far more potassium than sodium.",
-  "series": "Versus (scoreboard)",
-  "audience": "students",
-  "format": "short",
-  "scores": {
-   "curiosity": [
-    4,
-    "everyone buys fancy gym hydration drinks"
-   ],
-   "explainability": [
-    5,
-    "cell osmosis and electrolyte balance animates"
-   ],
-   "shelf_life": [
-    5,
-    "hydration biology never changes over time"
-   ],
-   "money": [
-    4,
-    "health beverage brands spend heavily online"
-   ]
-  },
-  "risk": "",
-  "search_query": "coconut water vs regular water hydration",
-  "wiki_title": "Coconut water",
-  "stats": {
-   "hn_points": 235,
-   "hn_comments": 156,
-   "wiki_article": "Coconut water",
-   "wiki_avg_30d": 172,
-   "wiki_views_24h": 170,
-   "wiki_change_pct": -1,
-   "yt_results": 1000000,
-   "yt_top_views": 984502,
-   "yt_median_top10_views": 72802,
-   "yt_recent_in_top10": 0,
-   "yt_top_title": "Coconut Water Hype vs. Science \ud83e\udd2f\u274c Gastroenterologist Explains",
-   "yt_top_channel": "Doctor Sethi ",
-   "yt_top_url": "https://youtu.be/V8A1ly6yXWg",
-   "yt_query": "coconut water vs regular water hydration"
-  },
-  "origin": {
-   "time": "2026-12-01T16:14:11+00:00",
-   "hours_ago": 126.6
-  },
-  "sources": [
-   {
-    "src": "hacker_news",
-    "title": "I randomly started caring about coconut water",
-    "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html"
-   }
-  ],
-  "demand": 73,
-  "competition": 49,
-  "quality": 90,
-  "opportunity": 76
- },
- {
-  "id": "2cca08520b38",
-  "key": "how-does-clicking-a-single-checkbox-prove-you-are-not-a-robot-",
-  "created_at": "2026-12-06T22:48:14.973719+00:00",
-  "kind": "evergreen",
-  "question": "How does clicking a single checkbox prove you are not a robot?",
-  "hook": "The website tracks your cursor before you even click.",
-  "about": "Google's reCAPTCHA service distinguishes human users from automated scripts by tracking micro-movements of cursor navigation and browser cookies before the click. Analyzing this invisible security filter reveals how subtle biological imperfections protect modern web infrastructure.",
-  "surprise": "Does reCAPTCHA really track microscopic cursor tremors to distinguish humans from automated scripts?",
-  "series": "How It Works (cutaway)",
-  "audience": "tech & AI",
-  "format": "short",
-  "scores": {
-   "curiosity": [
-    5,
-    "Everyone wonders how that checkbox works"
-   ],
-   "explainability": [
-    5,
-    "Visualizing cursor tracking paths is simple"
-   ],
-   "shelf_life": [
-    4,
-    "Bot detection concepts stay relevant long-term"
-   ],
-   "money": [
-    4,
-    "Cybersecurity software attracts high paying advertisers"
-   ]
-  },
-  "risk": "",
-  "search_query": "how recaptcha checkbox detects bots",
-  "wiki_title": "reCAPTCHA",
-  "stats": {
-   "wiki_article": "reCAPTCHA",
-   "wiki_avg_30d": 1,
-   "wiki_views_24h": 1,
-   "wiki_change_pct": 40
-  },
-  "origin": null,
-  "sources": [],
-  "demand": 5,
-  "competition": null,
-  "quality": 90,
-  "opportunity": 46
- },
- {
-  "id": "b191518a0a45",
-  "key": "movie-chloroform-vs-real-chloroform-does-a-rag-knock-you-out-instantly-",
-  "created_at": "2026-12-06T22:48:14.973719+00:00",
-  "kind": "evergreen",
-  "question": "Movie Chloroform vs Real Chloroform: Does a rag knock you out instantly?",
-  "hook": "Sniffing a rag in movies knocks you out immediately.",
-  "about": "Hollywood spy films portray chloroform as an instantaneous knockout weapon delivered via a single breath from a rag. In medical reality, surgical anesthesia using volatile solvents takes minutes of steady inhalation and carries a catastrophic risk of fatal suffocation.",
-  "surprise": "Does medical chloroform actually take up to five continuous minutes of inhalation to work?",
-  "series": "Versus (scoreboard)",
-  "audience": "movie & pop culture",
-  "format": "short",
-  "scores": {
-   "curiosity": [
-    5,
-    "Debunking famous movie tropes hooks viewers"
-   ],
-   "explainability": [
-    5,
-    "Scoreboard contrasts cinema versus medical reality"
-   ],
-   "shelf_life": [
-    5,
-    "Movie kidnap tropes endure across decades"
-   ],
-   "money": [
-    3,
-    "Broad entertainment topics draw standard rates"
-   ]
-  },
-  "risk": "medical",
-  "search_query": "does chloroform knock you out instantly",
-  "wiki_title": "Chloroform",
-  "stats": {
-   "wiki_article": "Chloroform",
-   "wiki_avg_30d": 785,
-   "wiki_views_24h": 701,
-   "wiki_change_pct": -11
-  },
-  "origin": null,
-  "sources": [],
-  "demand": 52,
-  "competition": null,
-  "quality": 90,
-  "opportunity": 67
- },
- {
-  "id": "c0c6946acf6f",
-  "key": "how-did-ancient-indian-stepwells-create-natural-air-conditioning-underground-",
-  "created_at": "2026-12-06T22:48:14.973719+00:00",
-  "kind": "evergreen",
-  "question": "How did ancient Indian stepwells create natural air conditioning underground?",
-  "hook": "Desert heat outside drops ten degrees inside these stairs.",
-  "about": "Centuries ago, Indian civil engineers designed massive geometric stepwells like Chand Baori that pooled deep groundwater below layered stone verandas. Studying these architectural marvels showcases how ancient builders engineered passive thermal microclimates without mechanical refrigeration.",
-  "surprise": "Are deep underground stepwells really up to six degrees cooler than the surface desert?",
-  "series": "How It Works (cutaway)",
-  "audience": "India-first",
-  "format": "both",
-  "scores": {
-   "curiosity": [
-    4,
-    "Ancient cooling engineering fascinates modern viewers"
-   ],
-   "explainability": [
-    5,
-    "Architectural cutaways illustrate thermodynamics very clearly"
-   ],
-   "shelf_life": [
-    5,
-    "Centuries old architecture never loses relevance"
-   ],
-   "money": [
-    3,
-    "Cultural heritage attracts normal education rates"
-   ]
-  },
-  "risk": "",
-  "search_query": "ancient indian stepwells architecture cooling",
-  "wiki_title": "Stepwell",
-  "stats": {
-   "wiki_article": "Stepwell",
-   "wiki_avg_30d": 181,
-   "wiki_views_24h": 131,
-   "wiki_change_pct": -28
-  },
-  "origin": null,
-  "sources": [],
-  "demand": 40,
-  "competition": null,
-  "quality": 85,
-  "opportunity": 60
- },
- {
-  "id": "e895bd5aadc7",
-  "key": "why-did-one-eccentric-man-release-shakespeare-s-birds-into-north-america-",
-  "created_at": "2026-12-06T22:48:14.973719+00:00",
-  "kind": "evergreen",
-  "question": "Why did one eccentric man release Shakespeare's birds into North America?",
-  "hook": "Hundreds of millions of birds came from one playwright.",
-  "about": "In 1890, an eccentric drug manufacturer released sixty European starlings into New York's Central Park with the goal of introducing every bird mentioned in Shakespeare's plays. Examining this historical act of acclimatization demonstrates how one person's obsession caused one of history's largest invasive ecological takeovers.",
-  "surprise": "Did a Shakespeare enthusiast really release sixty starlings that grew into hundreds of millions?",
-  "series": "What Actually Happened (mini-doc)",
-  "audience": "students",
-  "format": "long",
-  "scores": {
-   "curiosity": [
-    4,
-    "Shakespeare causing ecological disaster surprises everyone"
-   ],
-   "explainability": [
-    4,
-    "Animated bird migration maps illustrate expansion"
-   ],
-   "shelf_life": [
-    5,
-    "Ecological history remains fascinating for years"
-   ],
-   "money": [
-    3,
-    "Science history videos earn average rates"
-   ]
-  },
-  "risk": "",
-  "search_query": "starlings released central park shakespeare",
-  "wiki_title": "Common starling",
-  "stats": {
-   "wiki_article": "Common starling",
-   "wiki_avg_30d": 468,
-   "wiki_views_24h": 415,
-   "wiki_change_pct": -11
-  },
-  "origin": null,
-  "sources": [],
-  "demand": 48,
-  "competition": null,
-  "quality": 80,
-  "opportunity": 61
- },
- {
-  "id": "513a8bd0ff9d",
-  "key": "what-would-happen-if-you-fell-through-the-earth-s-center-",
-  "created_at": "2026-12-06T22:48:14.973719+00:00",
-  "kind": "evergreen",
-  "question": "What would happen if you fell through the Earth's center?",
-  "hook": "You would oscillate across the planet like a pendulum.",
-  "about": "Theoretical physicists often model what would happen if a jumper leaped into an airless tunnel drilled straight through Earth's core. Calculating this thought experiment illustrates how gravitational acceleration continuously shifts as planetary mass redistributes around a falling body.",
-  "surprise": "Would a human falling through Earth's core really oscillate back and forth every forty-two minutes?",
-  "series": "What If? (stickman)",
-  "audience": "students",
-  "format": "both",
-  "scores": {
-   "curiosity": [
-    5,
-    "Classic physics paradox sparks wild debate"
-   ],
-   "explainability": [
-    5,
-    "Stickman falling through Earth animates cleanly"
-   ],
-   "shelf_life": [
-    5,
-    "Theoretical physics thought experiments never age"
-   ],
-   "money": [
-    3,
-    "Pure science explainers get standard monetization"
-   ]
-  },
-  "risk": "",
-  "search_query": "fall through earth gravity tunnel",
-  "wiki_title": "Gravity train",
-  "stats": {
-   "wiki_article": "Gravity train",
-   "wiki_avg_30d": 30,
-   "wiki_views_24h": 24,
-   "wiki_change_pct": -20
-  },
-  "origin": null,
-  "sources": [],
-  "demand": 27,
-  "competition": null,
-  "quality": 90,
-  "opportunity": 56
- },
- {
-  "id": "96ce47b943cc",
-  "key": "how-do-airplane-emergency-masks-create-oxygen-without-heavy-tanks-",
-  "created_at": "2026-12-06T22:48:14.973719+00:00",
-  "kind": "evergreen",
-  "question": "How do airplane emergency masks create oxygen without heavy tanks?",
-  "hook": "Pulling down that plastic mask literally starts a fire.",
-  "about": "Commercial airliners cannot afford the dangerous weight of pressurized oxygen tanks for every single passenger. Instead, they rely on compact chemical canisters that generate breathable oxygen through an intense thermal reaction.",
-  "surprise": "The oxygen overhead comes from burning iron powder and sodium chlorate at nearly five hundred degrees.",
-  "series": "How It Works (cutaway)",
-  "audience": "general curious",
-  "format": "both",
-  "scores": {
-   "curiosity": [
-    4,
-    "Passengers always wonder how masks work."
-   ],
-   "explainability": [
-    5,
-    "Chemical cutaways are simple to animate."
-   ],
-   "shelf_life": [
-    5,
-    "Aviation safety mechanics never expire soon."
-   ],
-   "money": [
-    4,
-    "Travel and insurance brands pay well."
-   ]
-  },
-  "risk": "",
-  "search_query": "how airplane oxygen masks work",
-  "wiki_title": "Chemical oxygen generator",
-  "stats": {
-   "wiki_article": "Chemical oxygen generator",
-   "wiki_avg_30d": 97,
-   "wiki_views_24h": 120,
-   "wiki_change_pct": 24
-  },
-  "origin": null,
-  "sources": [],
-  "demand": 36,
-  "competition": null,
-  "quality": 90,
-  "opportunity": 60
- },
- {
-  "id": "61f055c38926",
-  "key": "how-did-a-ruptured-beer-vat-drown-eight-people-in-london-",
-  "created_at": "2026-12-06T22:48:14.973719+00:00",
-  "kind": "evergreen",
-  "question": "How did a ruptured beer vat drown eight people in London?",
-  "hook": "A fifteen-foot wave of fermented beer demolished London homes.",
-  "about": "In 1814, an enormous wooden fermentation vat at a London brewery burst under immense internal pressure. The resulting tidal wave of hot porter flooded surrounding basements and claimed eight lives.",
-  "surprise": "A British jury ruled the deadly alcoholic flood an unavoidable Act of God.",
-  "series": "True Weird Stories (comic)",
-  "audience": "general curious",
-  "format": "both",
-  "scores": {
-   "curiosity": [
-    5,
-    "Bizarre historical disasters make irresistible stories."
-   ],
-   "explainability": [
-    4,
-    "Comic panels illustrate street chaos well."
-   ],
-   "shelf_life": [
-    5,
-    "Historical events maintain permanent viewer relevance."
-   ],
-   "money": [
-    3,
-    "Tragic undertones limit high-end corporate sponsors."
-   ]
-  },
-  "risk": "tragedy",
-  "search_query": "london beer flood 1814",
-  "wiki_title": "London Beer Flood",
-  "stats": {
-   "wiki_article": "London Beer Flood",
-   "wiki_avg_30d": 160,
-   "wiki_views_24h": 123,
-   "wiki_change_pct": -23
-  },
-  "origin": null,
-  "sources": [],
-  "demand": 39,
-  "competition": null,
-  "quality": 85,
-  "opportunity": 59
- },
- {
-  "id": "1a5b7b367c0f",
-  "key": "how-does-the-overnight-repo-market-secretly-fund-global-banking-",
-  "created_at": "2026-12-06T22:48:14.973719+00:00",
-  "kind": "evergreen",
-  "question": "How does the overnight repo market secretly fund global banking?",
-  "hook": "Trillions of dollars change hands while you sleep.",
-  "about": "Commercial banks and institutional funds balance cash shortages every night through short-term collateralized borrowing. Without this trillion-dollar repurchase plumbing, major lenders would seize up and freeze daily transactions.",
-  "surprise": "Banks borrow against government bonds for less than twelve hours just to stay solvent.",
-  "series": "Money Moves (charts)",
-  "audience": "finance & crypto",
-  "format": "long",
-  "scores": {
-   "curiosity": [
-    4,
-    "Hidden financial machinery fascinates smart investors."
-   ],
-   "explainability": [
-    3,
-    "Complex collateral flows require careful charting."
-   ],
-   "shelf_life": [
-    5,
-    "Central banking mechanics remain perpetually relevant."
-   ],
-   "money": [
-    5,
-    "Institutional finance topics fetch top CPMs."
-   ]
-  },
-  "risk": "",
-  "search_query": "repo market explained simply",
-  "wiki_title": "Repurchase agreement",
-  "stats": {
-   "wiki_article": "Repurchase agreement",
-   "wiki_avg_30d": 66,
-   "wiki_views_24h": 74,
-   "wiki_change_pct": 12
-  },
-  "origin": null,
-  "sources": [],
-  "demand": 33,
-  "competition": null,
-  "quality": 85,
-  "opportunity": 56
- },
- {
-  "id": "a5ba8d263a9a",
-  "key": "how-does-your-smartphone-screen-know-where-your-finger-touches-",
-  "created_at": "2026-12-06T22:48:14.973719+00:00",
-  "kind": "evergreen",
-  "question": "How does your smartphone screen know where your finger touches?",
-  "hook": "Your phone screen is hunting for electrical theft.",
-  "about": "Modern touchscreens do not register mechanical pressure when you tap on glass. Instead, an invisible grid of conductive electrodes detects the tiny electrical charge your biological body naturally drains.",
-  "surprise": "Your finger works by stealing electrostatic charge from an invisible microscopic grid.",
-  "series": "How It Works (cutaway)",
-  "audience": "tech & AI",
-  "format": "both",
-  "scores": {
-   "curiosity": [
-    4,
-    "Daily tactile habits hide fascinating engineering."
-   ],
-   "explainability": [
-    5,
-    "Grid electrodes render beautifully in cutaways."
-   ],
-   "shelf_life": [
-    5,
-    "Capacitive display physics will remain standard."
-   ],
-   "money": [
-    4,
-    "Consumer hardware and electronics draw advertisers."
-   ]
-  },
-  "risk": "",
-  "search_query": "how capacitive touch screens work",
-  "wiki_title": "Capacitive sensing",
-  "stats": {
-   "wiki_article": "Capacitive sensing",
-   "wiki_avg_30d": 72,
-   "wiki_views_24h": 49,
-   "wiki_change_pct": -32
-  },
-  "origin": null,
-  "sources": [],
-  "demand": 33,
-  "competition": null,
-  "quality": 90,
-  "opportunity": 58
- },
- {
-  "id": "964f424f6aa7",
-  "key": "why-did-hundreds-of-medieval-citizens-dance-uncontrollably-until-dying-",
-  "created_at": "2026-12-06T22:48:14.973719+00:00",
-  "kind": "evergreen",
-  "question": "Why did hundreds of medieval citizens dance uncontrollably until dying?",
-  "hook": "One woman stepped outside and danced for days.",
-  "about": "In the summer of 1518, hundreds of residents in Strasbourg danced manic steps for weeks without resting. Historians still debate whether this lethal episode was mass psychogenic hysteria or mold-induced ergot poisoning.",
-  "surprise": "Local authorities hired musicians and built a stage believing more dancing cured it.",
-  "series": "True Weird Stories (comic)",
-  "audience": "general curious",
-  "format": "both",
-  "scores": {
-   "curiosity": [
-    5,
-    "Bizarre psychological epidemics capture immediate interest."
-   ],
-   "explainability": [
-    5,
-    "Comic format handles medieval panic brilliantly."
-   ],
-   "shelf_life": [
-    5,
-    "Historical mysteries retain enduring audience fascination."
-   ],
-   "money": [
-    3,
-    "Gothic historical topics earn moderate monetization."
-   ]
-  },
-  "risk": "medical",
-  "search_query": "dancing plague 1518 mystery",
-  "wiki_title": "Dancing plague of 1518",
-  "stats": {
-   "wiki_article": "Dancing plague of 1518",
-   "wiki_avg_30d": 1152,
-   "wiki_views_24h": 929,
-   "wiki_change_pct": -19
-  },
-  "origin": null,
-  "sources": [],
-  "demand": 55,
-  "competition": null,
-  "quality": 90,
-  "opportunity": 68
- },
- {
-  "id": "eb82c928f70b",
-  "key": "how-hot-are-the-powerhouses-inside-your-living-cells-",
-  "created_at": "2026-12-06T13:36:46.492726+00:00",
-  "kind": "hot",
-  "question": "How hot are the powerhouses inside your living cells?",
-  "hook": "Your cells contain tiny microscopic blast furnaces.",
-  "about": "Mitochondria convert nutrients into cellular energy through intense biochemical combustion. Recent thermal measurements reveal they run at surprisingly scorching temperatures compared to the rest of the body.",
-  "surprise": "Are microscopic cellular engines operating at nearly 50 degrees Celsius inside human tissue?",
-  "series": "How It Works (cutaway)",
-  "audience": "students",
-  "format": "both",
-  "scores": {
-   "curiosity": [
-    5,
-    "Mind-blowing biological fact about human bodies."
-   ],
-   "explainability": [
-    5,
-    "Mitochondria engines are easy to animate."
-   ],
-   "shelf_life": [
-    5,
-    "Fundamental cell biology never expires quickly."
-   ],
-   "money": [
-    3,
-    "Broad education appeal with modest CPMs."
-   ]
-  },
-  "risk": "",
-  "search_query": "how hot are mitochondria",
-  "wiki_title": "Mitochondrion",
-  "stats": {
-   "hn_points": 35,
-   "hn_comments": 4,
-   "wiki_article": "Mitochondrion",
-   "wiki_avg_30d": 124,
-   "wiki_views_24h": 101,
-   "wiki_change_pct": -18
-  },
-  "origin": {
-   "time": "2026-12-01T15:58:51+00:00",
-   "hours_ago": 117.6
-  },
-  "sources": [
-   {
-    "src": "hacker_news",
-    "title": "How Hot Are Mitochondria?",
-    "url": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria"
-   }
-  ],
-  "demand": 45,
-  "competition": null,
-  "quality": 90,
-  "opportunity": 64
- },
- {
-  "id": "8ae2b3f23bf9",
-  "key": "how-did-a-space-telescope-map-two-billion-stars-",
-  "created_at": "2026-12-06T13:36:46.492726+00:00",
-  "kind": "hot",
-  "question": "How did a space telescope map two billion stars?",
-  "hook": "Astronomers just finished the biggest 3D map ever.",
-  "about": "The European Space Agency's Gaia mission spent years tracking the positions and speeds of billions of celestial objects. This colossal cosmic survey is actively rewriting what we know about the Milky Way's shape and history.",
-  "surprise": "Gaia tracks subtle stellar movements accurate to a human hair on the Moon.",
-  "series": "How It Works (cutaway)",
-  "audience": "general curious",
-  "format": "long",
-  "scores": {
-   "curiosity": [
-    5,
-    "Vast cosmic scales fascinate casual viewers."
-   ],
-   "explainability": [
-    4,
-    "Parallax and orbits animate very clearly."
-   ],
-   "shelf_life": [
-    5,
-    "Stellar catalogs remain relevant for decades."
-   ],
-   "money": [
-    3,
-    "General science sponsors and education tech."
-   ]
-  },
-  "risk": "",
-  "search_query": "gaia telescope milky way map",
-  "wiki_title": "Gaia (spacecraft)",
-  "stats": {
-   "hn_points": 223,
-   "hn_comments": 91,
-   "wiki_article": "Gaia (spacecraft)",
-   "wiki_avg_30d": 308,
-   "wiki_views_24h": 816,
-   "wiki_change_pct": 165,
-   "yt_results": 177204,
-   "yt_top_views": 1590091,
-   "yt_median_top10_views": 81659,
-   "yt_recent_in_top10": 7,
-   "yt_top_title": "The best Milky Way animation, by Gaia",
-   "yt_top_channel": "European Space Agency, ESA",
-   "yt_top_url": "https://youtu.be/wEZBNsU4dMU",
-   "yt_query": "gaia telescope milky way map"
-  },
-  "origin": {
-   "time": "2026-12-06T02:14:12+00:00",
-   "hours_ago": 11.4
-  },
-  "sources": [
-   {
-    "src": "hacker_news",
-    "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
-    "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond"
-   }
-  ],
-  "demand": 86,
-  "competition": 70,
-  "quality": 85,
-  "opportunity": 77
- },
- {
-  "id": "c259886031c2",
-  "key": "why-is-the-internet-quietly-replacing-its-entire-encryption-system-",
-  "created_at": "2026-12-06T13:36:46.492726+00:00",
-  "kind": "hot",
-  "question": "Why is the internet quietly replacing its entire encryption system?",
-  "hook": "Engineers are rebuilding internet locks before quantum arrives.",
-  "about": "OpenSSH and major AI research labs are rapidly transitioning to composite post-quantum algorithms like ML-DSA. The goal is protecting today's encrypted communications against future quantum computers harvesting data right now.",
-  "surprise": "OpenSSH combines traditional and post-quantum keys simultaneously so neither alone can fail.",
-  "series": "How It Works (cutaway)",
-  "audience": "tech & AI",
-  "format": "both",
-  "scores": {
-   "curiosity": [
-    4,
-    "Explains invisible panic over future computing."
-   ],
-   "explainability": [
-    4,
-    "Padlocks and math visualisations work cleanly."
-   ],
-   "shelf_life": [
-    4,
-    "Quantum migration will take whole decade."
-   ],
-   "money": [
-    5,
-    "Cybersecurity software commands premier ad rates."
-   ]
-  },
-  "risk": "",
-  "search_query": "post quantum cryptography openssh",
-  "wiki_title": "Post-quantum cryptography",
-  "stats": {
-   "hn_points": 1156,
-   "hn_comments": 764,
-   "wiki_article": "Post-quantum cryptography",
-   "wiki_avg_30d": 3544,
-   "wiki_views_24h": 11695,
-   "wiki_change_pct": 230,
-   "yt_results": 6593,
-   "yt_top_views": 265511,
-   "yt_median_top10_views": 73,
-   "yt_recent_in_top10": 4,
-   "yt_top_title": "Post Quantum Cryptography - Computerphile",
-   "yt_top_channel": "Computerphile",
-   "yt_top_url": "https://youtu.be/_MoRcYLN-7U",
-   "yt_query": "post quantum cryptography openssh"
-  },
-  "origin": {
-   "time": "2026-12-05T17:22:31+00:00",
-   "hours_ago": 20.2
-  },
-  "sources": [
-   {
-    "src": "hacker_news",
-    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-    "url": "https://www.anthropic.com/news/joint-statement-cryptography"
-   },
-   {
-    "src": "hacker_news",
-    "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
-    "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94"
-   }
-  ],
-  "demand": 97,
-  "competition": 31,
-  "quality": 85,
-  "opportunity": 88
- },
- {
-  "id": "020673c6fe3e",
-  "key": "why-did-two-austrian-bakers-fight-a-nine-year-cake-war-",
-  "created_at": "2026-12-06T13:36:46.492726+00:00",
-  "kind": "hot",
-  "question": "Why did two Austrian bakers fight a nine-year cake war?",
-  "hook": "Two Viennese bakeries fought over apricot jam.",
-  "about": "The Sachertorte is one of the world's most famous chocolate desserts with a fierce trademark history. A bitter legal dispute erupted between Hotel Sacher and Demel pastry shop over who owned the original recipe.",
-  "surprise": "The decade-long lawsuit turned on whether jam went inside or on top.",
-  "series": "True Weird Stories (comic)",
-  "audience": "general curious",
-  "format": "short",
-  "scores": {
-   "curiosity": [
-    4,
-    "Petty culinary lawsuits are universally hilarious."
-   ],
-   "explainability": [
-    5,
-    "Cake diagrams and courtroom stickmen shine."
-   ],
-   "shelf_life": [
-    5,
-    "Historical food rivalries are endlessly rewatchable."
-   ],
-   "money": [
-    2,
-    "Food history earns moderate advertiser budgets."
-   ]
-  },
-  "risk": "",
-  "search_query": "sachertorte hotel sacher demel lawsuit",
-  "wiki_title": "Sachertorte",
-  "stats": {
-   "wiki_views_24h": 42237,
-   "wiki_change_pct": 9331,
-   "wiki_7d": [
-    354,
-    382,
-    371,
-    380,
-    329,
-    337,
-    982,
-    42237
-   ],
-   "wiki_article": "Sachertorte",
-   "wiki_avg_30d": 1735,
-   "yt_results": 10,
-   "yt_top_views": 260975,
-   "yt_median_top10_views": 1073,
-   "yt_recent_in_top10": 4,
-   "yt_top_title": "\u3010\u5931\u6557\uff1f\u3011\u30af\u30e9\u30b7\u30c3\u30af\u3067\u7f8e\u5473\u3057\u3044\uff01\u30a6\u30a3\u30fc\u30f3\u83d3\u5b50\u306e\u738b\u69d8\u30b6\u30c3\u30cf\u30c8\u30eb\u30c6\u306e\u4f5c\u308a\u65b9\u3000\u3010\u30cd\u30b3\u30ce\u30e1\u30ec\u30b7\u30d4\u3011",
-   "yt_top_channel": "NekonoME Cafe\u3010\u30cd\u30b3\u30ce\u30e1\u30ab\u30d5\u30a7\u3011",
-   "yt_top_url": "https://youtu.be/CzuEX2FtRY8",
-   "yt_query": "sachertorte hotel sacher demel lawsuit"
-  },
-  "origin": null,
-  "sources": [
-   {
-    "src": "wikipedia",
-    "title": "Sachertorte",
-    "url": "https://en.wikipedia.org/wiki/Sachertorte"
-   }
-  ],
-  "demand": 85,
-  "competition": 42,
-  "quality": 80,
-  "opportunity": 79
- },
- {
-  "id": "d570e3c73637",
-  "key": "how-did-a-mechanical-engineer-invent-floating-art-",
-  "created_at": "2026-12-06T13:36:46.492726+00:00",
-  "kind": "hot",
-  "question": "How did a mechanical engineer invent floating art?",
-  "hook": "An engineer put wire and tin into motion.",
-  "about": "Alexander Calder revolutionized modern sculpture by abandoning static stone to create delicately balanced hanging mobiles. His training in mechanical engineering allowed him to turn air currents into kinetic choreographies.",
-  "surprise": "The word mobile was coined specifically for Calder by artist Marcel Duchamp.",
-  "series": "How It Works (cutaway)",
-  "audience": "students",
-  "format": "short",
-  "scores": {
-   "curiosity": [
-    3,
-    "Niche art topic with clever physics."
-   ],
-   "explainability": [
-    5,
-    "Physics of balance points animates beautifully."
-   ],
-   "shelf_life": [
-    5,
-    "Classic art history topic never spoils."
-   ],
-   "money": [
-    2,
-    "Arts and culture attract lower CPMs."
-   ]
-  },
-  "risk": "",
-  "search_query": "alexander calder mobile physics art",
-  "wiki_title": "Alexander Calder",
-  "stats": {
-   "wiki_views_24h": 46378,
-   "wiki_change_pct": 5432,
-   "wiki_7d": [
-    315,
-    306,
-    372,
-    341,
-    1058,
-    489,
-    2988,
-    46378
-   ],
-   "wiki_article": "Alexander Calder",
-   "wiki_avg_30d": 1927,
-   "yt_results": 522,
-   "yt_top_views": 17205,
-   "yt_median_top10_views": 699,
-   "yt_recent_in_top10": 0,
-   "yt_top_title": "Alex Calder Mobile Timelapse",
-   "yt_top_channel": "Ben Lucas",
-   "yt_top_url": "https://youtu.be/jvz-iqAOFiQ",
-   "yt_query": "alexander calder mobile physics art"
-  },
-  "origin": null,
-  "sources": [
-   {
-    "src": "wikipedia",
-    "title": "Alexander Calder",
-    "url": "https://en.wikipedia.org/wiki/Alexander_Calder"
-   }
-  ],
-  "demand": 84,
-  "competition": 28,
-  "quality": 75,
-  "opportunity": 79
- },
- {
-  "id": "bca04841f4b6",
-  "key": "why-do-ship-bridges-have-completely-unreadable-screen-designs-",
-  "created_at": "2026-12-06T13:36:46.492726+00:00",
-  "kind": "hot",
-  "question": "Why do ship bridges have completely unreadable screen designs?",
-  "hook": "Cargo ships operate with dangerously confusing screens.",
-  "about": "Maritime cockpits are notorious for clashing proprietary software interfaces from dozens of disconnected nautical suppliers. OpenBridge was built as an open design standard to prevent catastrophic human errors at sea.",
-  "surprise": "Captains frequently juggle five screens with conflicting warning colors and icons.",
-  "series": "How It Works (cutaway)",
-  "audience": "tech & AI",
-  "format": "long",
-  "scores": {
-   "curiosity": [
-    4,
-    "Unseen UI problems in massive ships."
-   ],
-   "explainability": [
-    5,
-    "Contrasting bad UI with clean graphics."
-   ],
-   "shelf_life": [
-    4,
-    "Industrial design standards evolve very slowly."
-   ],
-   "money": [
-    4,
-    "B2B design and tech audience interest."
-   ]
-  },
-  "risk": "",
-  "search_query": "openbridge maritime ui design standards",
-  "wiki_title": "Human\u2013machine interface",
-  "stats": {
-   "hn_points": 363,
-   "hn_comments": 83,
-   "wiki_article": "Human\u2013machine interface",
-   "wiki_avg_30d": 8,
-   "wiki_views_24h": 4,
-   "wiki_change_pct": -51,
-   "yt_results": 11,
-   "yt_top_views": 2909153,
-   "yt_median_top10_views": 1808,
-   "yt_recent_in_top10": 0,
-   "yt_top_title": "Japanese version of GTA Vice City was Different!",
-   "yt_top_channel": "BlaZe Bits",
-   "yt_top_url": "https://youtu.be/Cg4ySvyqPtY",
-   "yt_query": "openbridge maritime ui design standards"
-  },
-  "origin": {
-   "time": "2026-12-05T21:31:51+00:00",
-   "hours_ago": 16.1
-  },
-  "sources": [
-   {
-    "src": "hacker_news",
-    "title": "OpenBridge, a modern standard for industrial UIs",
-    "url": "https://www.openbridge.no"
-   }
-  ],
-  "demand": 75,
-  "competition": 33,
-  "quality": 85,
-  "opportunity": 78
- },
- {
-  "id": "418cc0d81a6a",
-  "key": "how-do-hackers-steal-millions-from-crypto-bridges-without-code-errors-",
-  "created_at": "2026-12-06T13:36:46.492726+00:00",
-  "kind": "hot",
-  "question": "How do hackers steal millions from crypto bridges without code errors?",
-  "hook": "Hackers took millions without hacking smart contracts.",
-  "about": "Recent exploits drained over ten million dollars each from protocol infrastructures and bridge interfaces rather than core blockchain code. These breaches expose how traditional API key leaks and operational shortcuts bypass billion-dollar cryptography.",
-  "surprise": "Infrastructure server leaks accounted for more lost money than smart contract bugs.",
-  "series": "Money Moves (charts)",
-  "audience": "finance & crypto",
-  "format": "both",
-  "scores": {
-   "curiosity": [
-    4,
-    "Heist mechanics always hook curious viewers."
-   ],
-   "explainability": [
-    4,
-    "Flowcharts of stolen funds are intuitive."
-   ],
-   "shelf_life": [
-    3,
-    "DeFi exploits move on news cycles."
-   ],
-   "money": [
-    5,
-    "Crypto and finance pull top ad-revenue."
-   ]
-  },
-  "risk": "",
-  "search_query": "crypto bridge key compromise hack explained",
-  "wiki_title": "Cryptocurrency and crime",
-  "stats": {
-   "hack_usd": 13510000,
-   "wiki_article": "Cryptocurrency and crime",
-   "wiki_avg_30d": 83,
-   "wiki_views_24h": 116,
-   "wiki_change_pct": 40
-  },
-  "origin": {
-   "time": "2026-11-16T00:00:00+00:00",
-   "hours_ago": 493.6
-  },
-  "sources": [
-   {
-    "src": "defillama_hacks",
-    "title": "Lighter user Key Compromise hack: $10.4M via API Key Compromised",
-    "url": "https://defillama.com/hacks"
-   },
-   {
-    "src": "defillama_hacks",
-    "title": "Wagyu (XMR1) hack: $13.5M via Key Leaked via Infrastructure",
-    "url": "https://defillama.com/hacks"
-   },
-   {
-    "src": "defillama_hacks",
-    "title": "Gonka AI hack: $1.1M via Bridge Logic Flaw",
-    "url": "https://defillama.com/hacks"
-   }
-  ],
-  "demand": 35,
-  "competition": null,
-  "quality": 80,
-  "opportunity": 55
- },
- {
-  "id": "b2619deedd17",
-  "key": "why-are-scientists-finding-snakes-that-escape-by-doing-cartwheels-",
-  "created_at": "2026-12-06T13:36:46.492726+00:00",
-  "kind": "hot",
-  "question": "Why are scientists finding snakes that escape by doing cartwheels?",
-  "hook": "Some snakes do not slither to escape; they cartwheel.",
-  "about": "New slow-motion footage reveals dwarf reed snakes launching into defensive cartwheels to evade predators. It shows how unusual biomechanics evolve when traditional slithering isn't fast enough.",
-  "surprise": "Can snakes actually roll down hills like bicycle wheels?",
-  "series": "True Weird Stories (comic)",
-  "audience": "general curious",
-  "format": "both",
-  "scores": {
-   "curiosity": [
-    5,
-    "Snakes doing gymnastics sounds completely unbelievable."
-   ],
-   "explainability": [
-    5,
-    "Stick snakes rolling is effortlessly animated."
-   ],
-   "shelf_life": [
-    4,
-    "Bizarre animal behaviors stay relevant forever."
-   ],
-   "money": [
-    2,
-    "Animal science videos have moderate CPM."
-   ]
-  },
-  "risk": "",
-  "search_query": "cartwheeling snake escape",
-  "wiki_title": "Pseudorabdion longiceps",
-  "stats": {
-   "hn_points": 210,
-   "hn_comments": 42,
-   "wiki_article": "Pseudorabdion longiceps",
-   "wiki_avg_30d": 145,
-   "wiki_views_24h": 107,
-   "wiki_change_pct": -26
-  },
-  "origin": {
-   "time": "2026-12-01T22:32:34+00:00",
-   "hours_ago": 111.1
-  },
-  "sources": [
-   {
-    "src": "hacker_news",
-    "title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
-    "url": "https://www.sciencefocus.com/news/snakes-cartwheel-footage"
-   }
-  ],
-  "demand": 64,
-  "competition": null,
-  "quality": 80,
-  "opportunity": 68
- },
- {
-  "id": "cca17c98caab",
-  "key": "why-do-wildlife-rescuers-wrap-wild-owls-in-towel-burritos-",
-  "created_at": "2026-12-06T13:36:46.492726+00:00",
-  "kind": "hot",
-  "question": "Why do wildlife rescuers wrap wild owls in towel burritos?",
-  "hook": "Wrapping a deadly raptor like a burrito saves lives.",
-  "about": "Wildlife veterinarians routinely swaddle injured owls tightly in towels before weighing or treating them. This restraint technique prevents stress and keeps razor-sharp talons safely immobilized.",
-  "surprise": "Why does swaddling keep raptors completely calm?",
-  "series": "How It Works (cutaway)",
-  "audience": "general curious",
-  "format": "short",
-  "scores": {
-   "curiosity": [
-    4,
-    "Seeing burritos with owl heads fascinates."
-   ],
-   "explainability": [
-    5,
-    "Simple towel wrap diagrams work brilliantly."
-   ],
-   "shelf_life": [
-    4,
-    "Owl rescue methods do not change."
-   ],
-   "money": [
-    2,
-    "Wildlife topics attract family-friendly low CPM."
-   ]
-  },
-  "risk": "",
-  "search_query": "why wrap owls in towels",
-  "wiki_title": "Owl",
-  "stats": {
-   "hn_points": 544,
-   "hn_comments": 51,
-   "wiki_article": "Owl",
-   "wiki_avg_30d": 1338,
-   "wiki_views_24h": 1147,
-   "wiki_change_pct": -14,
-   "yt_results": 552893,
-   "yt_top_views": 7618237,
-   "yt_median_top10_views": 721,
-   "yt_recent_in_top10": 4,
-   "yt_top_title": "How to Wrap an Owl",
-   "yt_top_channel": "Owls in Towels",
-   "yt_top_url": "https://youtu.be/xSjprqNYu6A",
-   "yt_query": "why wrap owls in towels"
-  },
-  "origin": {
-   "time": "2026-12-04T14:55:21+00:00",
-   "hours_ago": 46.7
-  },
-  "sources": [
-   {
-    "src": "hacker_news",
-    "title": "Owls in Towels",
-    "url": "https://owlsintowels.org/"
-   }
-  ],
-  "demand": 85,
-  "competition": 41,
-  "quality": 75,
-  "opportunity": 77
- },
- {
-  "id": "f3a04d8f4d1c",
-  "key": "what-is-the-busy-beaver-game-that-breaks-computer-science-",
-  "created_at": "2026-12-06T13:36:46.492726+00:00",
-  "kind": "hot",
-  "question": "What is the Busy Beaver game that breaks computer science?",
-  "hook": "A tiny program can outrun the entire universe.",
-  "about": "The Busy Beaver challenge searches for the smallest programs that produce the maximum output before halting. It explores the hard mathematical boundary of what computers can ever calculate.",
-  "surprise": "What makes BB(5) virtually impossible to prove?",
-  "series": "What If? (stickman)",
-  "audience": "tech & AI",
-  "format": "long",
-  "scores": {
-   "curiosity": [
-    5,
-    "Incomprehensibly large numbers blow viewers' minds."
-   ],
-   "explainability": [
-    4,
-    "Turing machines are simple stickman visuals."
-   ],
-   "shelf_life": [
-    5,
-    "Theoretical computer science never truly expires."
-   ],
-   "money": [
-    3,
-    "Math topics attract niche software developers."
-   ]
-  },
-  "risk": "",
-  "search_query": "busy beaver turing machine explained",
-  "wiki_title": "Busy beaver",
-  "stats": {
-   "hn_points": 15,
-   "hn_comments": 2,
-   "wiki_article": "Busy beaver",
-   "wiki_avg_30d": 844,
-   "wiki_views_24h": 683,
-   "wiki_change_pct": -19
-  },
-  "origin": {
-   "time": "2026-12-04T19:27:47+00:00",
-   "hours_ago": 42.1
-  },
-  "sources": [
-   {
-    "src": "hacker_news",
-    "title": "The Busy Beaver Frontier (2020) [pdf]",
-    "url": "https://www.scottaaronson.com/papers/bb.pdf"
-   }
-  ],
-  "demand": 51,
-  "competition": null,
-  "quality": 85,
-  "opportunity": 64
- },
- {
-  "id": "d29d94ece542",
-  "key": "did-archaeologists-finally-locate-alexander-the-great-in-alexandria-s-shallalat-",
-  "created_at": "2026-12-06T13:36:46.492726+00:00",
-  "kind": "hot",
-  "question": "Did archaeologists finally locate Alexander the Great in Alexandria's Shallalat Gardens?",
-  "hook": "History's most famous lost tomb might be found.",
-  "about": "Decades of excavation in Alexandria's Shallalat Gardens have unearthed royal Macedonian foundations possibly tied to Alexander the Great. His actual resting place remains one of the greatest unsolved archaeological puzzles in history.",
-  "surprise": "Could Alexander's tomb be hiding under modern gardens?",
-  "series": "What Actually Happened (mini-doc)",
-  "audience": "general curious",
-  "format": "long",
-  "scores": {
-   "curiosity": [
-    5,
-    "Alexander's tomb is history's greatest mystery."
-   ],
-   "explainability": [
-    4,
-    "Maps and archaeological strata animate cleanly."
-   ],
-   "shelf_life": [
-    5,
-    "Historical archaeology mysteries stay evergreen forever."
-   ],
-   "money": [
-    2,
-    "History niche garners standard YouTube rates."
-   ]
-  },
-  "risk": "",
-  "search_query": "alexander the great tomb shallalat gardens",
-  "wiki_title": "Tomb of Alexander the Great",
-  "stats": {
-   "hn_points": 75,
-   "hn_comments": 4,
-   "wiki_article": "Tomb of Alexander the Great",
-   "wiki_avg_30d": 749,
-   "wiki_views_24h": 3281,
-   "wiki_change_pct": 338
-  },
-  "origin": {
-   "time": "2026-12-02T13:18:58+00:00",
-   "hours_ago": 96.3
-  },
-  "sources": [
-   {
-    "src": "hacker_news",
-    "title": "Evidence for the Tomb of Alexander the Great at Alexandria's Shallalat Gardens",
-    "url": "https://www.academia.edu/182065274/The_Sema_of_Alexandria_Archaeological_Architectural_and_Topographical_Evidence_for_the_Monumental_Mausoleum_at_the_Shallalat_Gardens"
-   }
-  ],
-  "demand": 68,
-  "competition": null,
-  "quality": 80,
-  "opportunity": 70
- },
- {
-  "id": "b6d77c8e2d3f",
-  "key": "how-did-deleting-two-lines-of-code-break-global-encryption-",
-  "created_at": "2026-12-06T13:36:46.492726+00:00",
-  "kind": "hot",
-  "question": "How did deleting two lines of code break global encryption?",
-  "hook": "One well-intentioned code cleanup broke world cryptography.",
-  "about": "In 2006, a Debian maintainer removed two lines to silence a compiler warning, unwittingly crippling Linux's random number generator. The mistake went unnoticed for years, leaving SSH keys and email signatures predictable.",
-  "surprise": "Did deleting a warning break millions of keys?",
-  "series": "What Actually Happened (mini-doc)",
-  "audience": "tech & AI",
-  "format": "both",
-  "scores": {
-   "curiosity": [
-    4,
-    "Tiny developer mistakes causing catastrophe intrigue."
-   ],
-   "explainability": [
-    4,
-    "Visualizing predictable dice rolls explains encryption."
-   ],
-   "shelf_life": [
-    5,
-    "Classic security history remains valuable forever."
-   ],
-   "money": [
-    4,
-    "Cybersecurity audiences drive strong software ads."
-   ]
-  },
-  "risk": "",
-  "search_query": "debian openssl cve 2008 0166",
-  "wiki_title": "OpenSSL",
-  "stats": {
-   "hn_points": 224,
-   "hn_comments": 37,
-   "wiki_article": "OpenSSL",
-   "wiki_avg_30d": 213,
-   "wiki_views_24h": 358,
-   "wiki_change_pct": 68,
-   "yt_results": 43,
-   "yt_top_views": 16366,
-   "yt_median_top10_views": 465,
-   "yt_recent_in_top10": 2,
-   "yt_top_title": "Debian's OpenSSL Bug Lingers 16 Years Later",
-   "yt_top_channel": "Brodie Robertson",
-   "yt_top_url": "https://youtu.be/-mXdH7u5ffY",
-   "yt_query": "debian openssl cve 2008 0166"
-  },
-  "origin": {
-   "time": "2026-12-05T19:12:56+00:00",
-   "hours_ago": 18.4
-  },
-  "sources": [
-   {
-    "src": "hacker_news",
-    "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
-    "url": "https://dreamstation.systems/personal/dkimdebian.html"
-   }
-  ],
-  "demand": 66,
-  "competition": 33,
-  "quality": 85,
-  "opportunity": 74
- },
- {
-  "id": "a317dea277cb",
-  "key": "how-did-hackers-steal-twelve-million-dollars-using-validator-keys-",
-  "created_at": "2026-12-06T13:36:46.492726+00:00",
-  "kind": "hot",
-  "question": "How did hackers steal twelve million dollars using validator keys?",
-  "hook": "A single compromised key drained twelve million dollars.",
-  "about": "Chainflip's automated market maker suffered a twelve million dollar breach after an internal validator key was exposed. It demonstrates how decentralized smart contracts can collapse when server-side private key security fails.",
-  "surprise": "Chainflip lost $12.0M purely through a compromised validator key.",
-  "series": "Money Moves (charts)",
-  "audience": "finance & crypto",
-  "format": "both",
-  "scores": {
-   "curiosity": [
-    4,
-    "Massive digital heists always generate intrigue."
-   ],
-   "explainability": [
-    4,
-    "Flowcharts showing key theft clarify mechanics."
-   ],
-   "shelf_life": [
-    3,
-    "Crypto hacks fade as patches roll."
-   ],
-   "money": [
-    5,
-    "Web3 finance commands highest ad rates."
-   ]
-  },
-  "risk": "",
-  "search_query": "chainflip validator key hack explained",
-  "wiki_title": "Decentralized finance",
-  "stats": {
-   "hack_usd": 11960000,
-   "wiki_article": "Decentralized finance",
-   "wiki_avg_30d": 135,
-   "wiki_views_24h": 139,
-   "wiki_change_pct": 3
-  },
-  "origin": {
-   "time": "2026-11-21T00:00:00+00:00",
-   "hours_ago": 373.6
-  },
-  "sources": [
-   {
-    "src": "defillama_hacks",
-    "title": "Chainflip AMM hack: $12.0M via Validator Key Compromised",
-    "url": "https://defillama.com/hacks"
-   }
-  ],
-  "demand": 38,
-  "competition": null,
-  "quality": 80,
-  "opportunity": 57
- },
- {
-  "id": "98959f20caf3",
-  "key": "how-did-a-bargain-bin-web-extension-take-over-tech-",
-  "created_at": "2026-12-06T13:36:46.492726+00:00",
-  "kind": "hot",
-  "question": "How did a bargain-bin web extension take over tech?",
-  "hook": "How did dot xyz conquer Google and Web3?",
-  "about": "The .xyz domain began as an inexpensive alternative to .com before exploding when Google rebranded under Alphabet's abc.xyz. It subsequently became the premier digital identity extension for web3 founders and tech startups.",
-  "surprise": "Why did Google choose dot xyz over dot com?",
-  "series": "Money Moves (charts)",
-  "audience": "tech & AI",
-  "format": "both",
-  "scores": {
-   "curiosity": [
-    4,
-    "Viewers wonder why sites choose xyz."
-   ],
-   "explainability": [
-    4,
-    "Timeline charts of domain pricing work."
-   ],
-   "shelf_life": [
-    4,
-    "Domain branding history remains widely relevant."
-   ],
-   "money": [
-    4,
-    "Web hosting and tech sponsors pay."
-   ]
-  },
-  "risk": "",
-  "search_query": "why google uses xyz domain",
-  "wiki_title": ".xyz",
-  "stats": {
-   "wiki_views_24h": 42013,
-   "wiki_change_pct": 130,
-   "wiki_7d": [
-    24442,
-    24372,
-    21667,
-    18409,
-    13282,
-    10622,
-    15310,
-    42013
-   ],
-   "wiki_article": ".xyz",
-   "wiki_avg_30d": 47378,
-   "yt_results": 485044,
-   "yt_top_views": 1491136,
-   "yt_median_top10_views": 9557,
-   "yt_recent_in_top10": 1,
-   "yt_top_title": "Create a google account using business domain / custom email",
-   "yt_top_channel": "Pixel Media",
-   "yt_top_url": "https://youtu.be/a0h4G2QwKnA",
-   "yt_query": "why google uses xyz domain"
-  },
-  "origin": null,
-  "sources": [
-   {
-    "src": "wikipedia",
-    "title": ".xyz",
-    "url": "https://en.wikipedia.org/wiki/.xyz"
-   }
-  ],
-  "demand": 94,
-  "competition": 43,
-  "quality": 80,
-  "opportunity": 83
- },
- {
-  "id": "e6d87a62f4c0",
-  "key": "why-is-calculating-dates-in-databases-surprisingly-broken-",
-  "created_at": "2026-12-06T13:36:46.492726+00:00",
-  "kind": "hot",
-  "question": "Why is calculating dates in databases surprisingly broken?",
-  "hook": "Timezones and leap seconds break enterprise software daily.",
-  "about": "Storing dates inside database systems like PostgreSQL seems simple until daylight saving, leap seconds, and local offsets collide. Programmers constantly battle edge-case bugs created by human calendar politics rather than computer logic.",
-  "surprise": "Why do timezone offsets shift during the year?",
-  "series": "How It Works (cutaway)",
-  "audience": "students",
-  "format": "long",
-  "scores": {
-   "curiosity": [
-    4,
-    "Simple tasks turning chaotic creates interest."
-   ],
-   "explainability": [
-    5,
-    "Calendars and clocks visually clash easily."
-   ],
-   "shelf_life": [
-    5,
-    "Date math nightmares will outlive us."
-   ],
-   "money": [
-    4,
-    "Developer tool advertisers pay top tier."
-   ]
-  },
-  "risk": "",
-  "search_query": "why timezones break database queries",
-  "wiki_title": "PostgreSQL",
-  "stats": {
-   "hn_points": 12,
-   "hn_comments": 6,
-   "wiki_article": "PostgreSQL",
-   "wiki_avg_30d": 734,
-   "wiki_views_24h": 448,
-   "wiki_change_pct": -39
-  },
-  "origin": {
-   "time": "2026-12-03T10:59:21+00:00",
-   "hours_ago": 74.6
-  },
-  "sources": [
-   {
-    "src": "hacker_news",
-    "title": "Handling dates and times in SQL queries with PostgreSQL",
-    "url": "https://www.mon-code.net/post/186/handling-dates-and-times-in-sql-queries-with-postgresql"
-   }
-  ],
-  "demand": 49,
-  "competition": null,
-  "quality": 90,
-  "opportunity": 66
- },
- {
-  "id": "5da6f0d03da4",
-  "key": "can-a-modern-operating-system-run-on-a-1986-computer-",
-  "created_at": "2026-12-06T13:36:46.492726+00:00",
-  "kind": "hot",
-  "question": "Can a modern operating system run on a 1986 computer?",
-  "hook": "This ancient 1986 computer just booted modern Linux.",
-  "about": "Developers managed to compile and boot a modern Linux kernel on a vintage Macintosh Plus with only four megabytes of memory. The project reveals the extreme engineering tricks required to squeeze bloated modern software into microscopic hardware limits.",
-  "surprise": "Does a stock 1986 Mac Plus really have enough RAM to load modern Linux?",
-  "series": "How It Works (cutaway)",
-  "audience": "tech & AI",
-  "format": "both",
-  "scores": {
-   "curiosity": [
-    5,
-    "Extreme retro computing challenge fascinates hackers"
-   ],
-   "explainability": [
-    4,
-    "Clear memory architecture diagrams make sense"
-   ],
-   "shelf_life": [
-    5,
-    "Vintage computing feats stay perpetually interesting"
-   ],
-   "money": [
-    3,
-    "Niche developer and hobbyist ad demographic"
-   ]
-  },
-  "risk": "",
-  "search_query": "linux on macintosh plus",
-  "wiki_title": "Macintosh Plus",
-  "stats": {
-   "hn_points": 157,
-   "hn_comments": 42,
-   "wiki_article": "Macintosh Plus",
-   "wiki_avg_30d": 147,
-   "wiki_views_24h": 215,
-   "wiki_change_pct": 47
-  },
-  "origin": {
-   "time": "2026-12-06T00:37:45+00:00",
-   "hours_ago": 13.0
-  },
-  "sources": [
-   {
-    "src": "hacker_news",
-    "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
-    "url": "https://github.com/ActionRetro/nugget-linux"
-   }
-  ],
-  "demand": 61,
-  "competition": null,
-  "quality": 85,
-  "opportunity": 69
- },
- {
-  "id": "51fcaf838523",
-  "key": "how-did-hackers-steal-nearly-ten-million-dollars-through-a-bridge-",
-  "created_at": "2026-12-06T13:36:46.492726+00:00",
-  "kind": "hot",
-  "question": "How did hackers steal nearly ten million dollars through a bridge?",
-  "hook": "A fake token just drained ten million dollars.",
-  "about": "The ApeChain Bridge lost roughly 9.9 million dollars after attackers exploited an unbacked minting flaw. Cross-chain crypto bridges remain the primary target for massive decentralized finance exploits due to cross-chain verification vulnerabilities.",
-  "surprise": "The attackers extracted $9.9M by minting tokens without backing collateral.",
-  "series": "Money Moves (charts)",
-  "audience": "finance & crypto",
-  "format": "short",
-  "scores": {
-   "curiosity": [
-    4,
-    "Heist mechanics always spark strong curiosity"
-   ],
-   "explainability": [
-    4,
-    "Bridge balance sheets are easily drawn"
-   ],
-   "shelf_life": [
-    3,
-    "Specific crypto exploits fade fairly quickly"
-   ],
-   "money": [
-    5,
-    "Web3 finance audiences command premium rates"
-   ]
-  },
-  "risk": "",
-  "search_query": "apechain bridge hack unbacked mint",
-  "wiki_title": "Cryptocurrency and crime",
-  "stats": {
-   "hack_usd": 9870000,
-   "wiki_article": "Cryptocurrency and crime",
-   "wiki_avg_30d": 83,
-   "wiki_views_24h": 116,
-   "wiki_change_pct": 40
-  },
-  "origin": {
-   "time": "2026-12-02T00:00:00+00:00",
-   "hours_ago": 109.6
-  },
-  "sources": [
-   {
-    "src": "defillama_hacks",
-    "title": "ApeChain Bridge hack: $9.9M via Unbacked Mint",
-    "url": "https://defillama.com/hacks"
-   }
-  ],
-  "demand": 35,
-  "competition": null,
-  "quality": 80,
-  "opportunity": 55
- },
- {
-  "id": "f8ae74a5b046",
-  "key": "how-do-scientists-look-directly-inside-a-living-brain-",
-  "created_at": "2026-12-06T13:36:46.492726+00:00",
-  "kind": "hot",
-  "question": "How do scientists look directly inside a living brain?",
-  "hook": "Lasers can now watch individual brain cells fire.",
-  "about": "Two-photon mesoscopes are advanced optical instruments that allow neuroscientists to image deep cellular activity across millimeters of brain tissue. Unlike standard microscopes, this technology tracks millions of individual firing neurons simultaneously without destroying living tissue.",
-  "surprise": "How can infrared light penetrate deep living tissue without frying it?",
-  "series": "How It Works (cutaway)",
-  "audience": "general curious",
-  "format": "long",
-  "scores": {
-   "curiosity": [
-    5,
-    "Seeing thought in action is mind-bending"
-   ],
-   "explainability": [
-    4,
-    "Laser penetration diagrams are very visual"
-   ],
-   "shelf_life": [
-    5,
-    "Fundamental neuroscience technology remains relevant long-term"
-   ],
-   "money": [
-    3,
-    "Science explainers attract moderate advertiser rates"
-   ]
-  },
-  "risk": "",
-  "search_query": "two photon mesoscope brain imaging",
-  "wiki_title": "Two-photon excitation microscopy",
-  "stats": {
-   "hn_points": 71,
-   "hn_comments": 9,
-   "wiki_article": "Two-photon excitation microscopy",
-   "wiki_avg_30d": 46,
-   "wiki_views_24h": 31,
-   "wiki_change_pct": -32
-  },
-  "origin": {
-   "time": "2026-12-02T10:05:16+00:00",
-   "hours_ago": 99.5
-  },
-  "sources": [
-   {
-    "src": "hacker_news",
-    "title": "Two-Photon Mesoscope",
-    "url": "https://github.com/benkrasnow/Two_photon_mesoscope"
-   }
-  ],
-  "demand": 51,
-  "competition": null,
-  "quality": 85,
-  "opportunity": 64
- },
- {
-  "id": "0d233bf1ba23",
-  "key": "why-don-t-bugs-freeze-to-death-in-sub-zero-snow-",
-  "created_at": "2026-12-06T13:36:46.492726+00:00",
-  "kind": "hot",
-  "question": "Why don't bugs freeze to death in sub-zero snow?",
-  "hook": "These tiny insects walk comfortably on freezing snow.",
-  "about": "Snow insects thrive in winter conditions that should theoretically freeze their internal bodily fluids solid. They rely on specialized antifreeze proteins and biological supercooling tricks that stop lethal ice crystals from nucleating inside their cells.",
-  "surprise": "How do insect body fluids supercool below freezing without turning into ice?",
-  "series": "How It Works (cutaway)",
-  "audience": "students",
-  "format": "both",
-  "scores": {
-   "curiosity": [
-    5,
-    "Defying freezing conditions feels completely unnatural"
-   ],
-   "explainability": [
-    5,
-    "Ice crystal cellular mechanics animate easily"
-   ],
-   "shelf_life": [
-    5,
-    "Biological survival mechanics never get outdated"
-   ],
-   "money": [
-    2,
-    "Educational science attracts standard educational cpm"
-   ]
-  },
-  "risk": "",
-  "search_query": "how snow insects survive freezing",
-  "wiki_title": "Antifreeze protein",
-  "stats": {
-   "hn_points": 35,
-   "hn_comments": 4,
-   "wiki_article": "Antifreeze protein",
-   "wiki_avg_30d": 35,
-   "wiki_views_24h": 28,
-   "wiki_change_pct": -20
-  },
-  "origin": {
-   "time": "2026-12-04T15:57:15+00:00",
-   "hours_ago": 45.7
-  },
-  "sources": [
-   {
-    "src": "hacker_news",
-    "title": "They should be dead: how snow insects survive freezing temps",
-    "url": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/"
-   }
-  ],
-  "demand": 43,
-  "competition": null,
-  "quality": 85,
-  "opportunity": 61
- },
- {
-  "id": "4e531a7f7290",
-  "key": "can-two-different-ai-models-translate-each-other-s-thoughts-",
-  "created_at": "2026-12-06T13:36:46.492726+00:00",
-  "kind": "hot",
-  "question": "Can two different AI models translate each other's thoughts?",
-  "hook": "Different AIs secretly share the same inner geometry.",
-  "about": "Researchers discovered that independently trained language models develop remarkably similar geometric representations of concepts in high-dimensional space. By applying a simple rotational transformation called Plato's Key, one AI can directly understand and reuse another's internal embeddings.",
-  "surprise": "Can a simple mathematical rotation map one AI's brain onto another?",
-  "series": "How It Works (cutaway)",
-  "audience": "tech & AI",
-  "format": "long",
-  "scores": {
-   "curiosity": [
-    4,
-    "Universal latent space sounds almost mystical"
-   ],
-   "explainability": [
-    4,
-    "Geometric rotations in vector space animate"
-   ],
-   "shelf_life": [
-    4,
-    "Foundational machine learning concepts remain enduring"
-   ],
-   "money": [
-    5,
-    "Enterprise tech and AI audience value"
-   ]
-  },
-  "risk": "",
-  "search_query": "platos key llm vector representation",
-  "wiki_title": "Word embedding",
-  "stats": {
-   "hn_points": 86,
-   "hn_comments": 25,
-   "wiki_article": "Word embedding",
-   "wiki_avg_30d": 119,
-   "wiki_views_24h": 111,
-   "wiki_change_pct": -6
-  },
-  "origin": {
-   "time": "2026-12-06T02:30:00+00:00",
-   "hours_ago": 11.1
-  },
-  "sources": [
-   {
-    "src": "hacker_news",
-    "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
-    "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key"
-   }
-  ],
-  "demand": 54,
-  "competition": null,
-  "quality": 85,
-  "opportunity": 66
- },
- {
-  "id": "e2c4fe089f86",
-  "key": "why-does-the-federal-reserve-control-the-price-of-gold-",
-  "created_at": "2026-12-06T13:36:46.492726+00:00",
-  "kind": "hot",
-  "question": "Why does the Federal Reserve control the price of gold?",
-  "hook": "One US interest rate decision shifts world gold.",
-  "about": "The United States Federal Reserve's monetary policy dictates real bond yields, which directly compete with non-yielding assets like physical bullion. In markets like India, Fed rate shifts trigger currency exchange fluctuations that transform domestic gold prices and import demand.",
-  "surprise": "Why does a US central bank decision dictate gold prices globally?",
-  "series": "Money Moves (charts)",
-  "audience": "India-first",
-  "format": "both",
-  "scores": {
-   "curiosity": [
-    4,
-    "Gold is a universal household store"
-   ],
-   "explainability": [
-    5,
-    "Interest rates vs gold curves animate"
-   ],
-   "shelf_life": [
-    5,
-    "Macroeconomic principles remain perpetually evergreen online"
-   ],
-   "money": [
-    5,
-    "Financial investment topics have top ad-rates"
-   ]
-  },
-  "risk": "",
-  "search_query": "fed interest rates gold price impact",
-  "wiki_title": "Gold as an investment",
-  "stats": {
-   "google_searches": "200+",
-   "google_geo": "IN",
-   "wiki_article": "Gold as an investment",
-   "wiki_avg_30d": 123,
-   "wiki_views_24h": 129,
-   "wiki_change_pct": 5
-  },
-  "origin": {
-   "time": "2026-12-06T05:10:00-08:00",
-   "hours_ago": 0.4
-  },
-  "sources": [
-   {
-    "src": "google_trends_IN",
-    "title": "us federal reserve gold price impact",
-    "url": "https://www.kitco.com/news/article/2026-12-04/wall-street-abandons-bearish-bias-after-gold-flirts-3800-main-street"
-   }
-  ],
-  "demand": 38,
-  "competition": null,
-  "quality": 95,
-  "opportunity": 63
- },
- {
-  "id": "abff66d5c059",
-  "key": "why-is-it-impossible-to-create-a-third-smartphone-operating-system-",
-  "created_at": "2026-12-06T13:36:46.492726+00:00",
-  "kind": "hot",
-  "question": "Why is it impossible to create a third smartphone operating system?",
-  "hook": "Android and Apple wiped out every single challenger.",
-  "about": "Despite widespread consumer frustration with the mobile duopoly, multi-billion-dollar attempts to create alternative operating systems have failed. The brutal economics of the two-sided developer platform creates an inescapable moat that protects iOS and Android from any new entrant.",
-  "surprise": "Why did even tech giants fail to keep mobile OS alternatives alive?",
-  "series": "Versus (scoreboard)",
-  "audience": "tech & AI",
-  "format": "long",
-  "scores": {
-   "curiosity": [
-    4,
-    "People hate duopolies and love underdogs"
-   ],
-   "explainability": [
-    5,
-    "Two-sided market platform economics illustrate clearly"
-   ],
-   "shelf_life": [
-    5,
-    "Mobile market dominance dynamics remain relevant"
-   ],
-   "money": [
-    4,
-    "High smartphone consumer and tech interest"
-   ]
-  },
-  "risk": "",
-  "search_query": "third mobile os failure reasons",
-  "wiki_title": "Mobile operating system",
-  "stats": {
-   "hn_points": 332,
-   "hn_comments": 275,
-   "wiki_article": "Mobile operating system",
-   "wiki_avg_30d": 256,
-   "wiki_views_24h": 245,
-   "wiki_change_pct": -4,
-   "yt_results": 1000000,
-   "yt_top_views": 3345583,
-   "yt_median_top10_views": 51419,
-   "yt_recent_in_top10": 1,
-   "yt_top_title": "Why The Windows Phone Failed",
-   "yt_top_channel": "Apple Explained",
-   "yt_top_url": "https://youtu.be/SNEF1ujd2Mc",
-   "yt_query": "third mobile os failure reasons"
-  },
-  "origin": {
-   "time": "2026-12-05T19:30:07+00:00",
-   "hours_ago": 18.1
-  },
-  "sources": [
-   {
-    "src": "hacker_news",
-    "title": "The need for at least a third mobile OS option",
-    "url": "https://blog.ovalerio.net/archives/3359"
-   }
-  ],
-  "demand": 79,
-  "competition": 50,
-  "quality": 90,
-  "opportunity": 79
- },
- {
-  "id": "d2e99f99cd98",
-  "key": "what-happens-when-you-let-an-ai-fly-a-drone-",
-  "created_at": "2026-12-06T13:36:46.492726+00:00",
-  "kind": "hot",
-  "question": "What happens when you let an AI fly a drone?",
-  "hook": "Giving an autonomous AI full control of drones.",
-  "about": "Tinkering experimenters hooked frontier AI models directly into cheap toy drones to test physical spatial reasoning in the wild. The experiments showcase both the surprising navigation instincts and hilarious physical blunders of giving language models physical bodies.",
-  "surprise": "Can a cheap toy drone be guided purely through LLM instructions?",
-  "series": "True Weird Stories (comic)",
-  "audience": "tech & AI",
-  "format": "short",
-  "scores": {
-   "curiosity": [
-    5,
-    "Putting AI in flying machines thrills"
-   ],
-   "explainability": [
-    5,
-    "Drone crashes and stickman physics excel"
-   ],
-   "shelf_life": [
-    4,
-    "Embodied AI testing is just beginning"
-   ],
-   "money": [
-    4,
-    "Robotics and AI bring lucrative sponsorships"
-   ]
-  },
-  "risk": "",
-  "search_query": "claude ai controls toy drone",
-  "wiki_title": "Unmanned aerial vehicle",
-  "stats": {
-   "hn_points": 239,
-   "hn_comments": 94,
-   "wiki_article": "Unmanned aerial vehicle",
-   "wiki_avg_30d": 817,
-   "wiki_views_24h": 824,
-   "wiki_change_pct": 1,
-   "yt_results": 536256,
-   "yt_top_views": 6841749,
-   "yt_median_top10_views": 1858,
-   "yt_recent_in_top10": 4,
-   "yt_top_title": "Drone Programming With Python Course | 3 Hours | Including x4 Projects | Computer Vision",
-   "yt_top_channel": "Murtaza's Workshop - Robotics and AI",
-   "yt_top_url": "https://youtu.be/LmEcyQnfpDA",
-   "yt_query": "claude ai controls toy drone"
-  },
-  "origin": {
-   "time": "2026-12-05T23:13:03+00:00",
-   "hours_ago": 14.4
-  },
-  "sources": [
-   {
-    "src": "hacker_news",
-    "title": "I gave Claude a $100 drone and some instructions",
-    "url": "https://oleksgorpynich.com/blog/claude-drone"
-   }
-  ],
-  "demand": 84,
-  "competition": 45,
-  "quality": 90,
-  "opportunity": 82
- },
- {
-  "id": "8a8d52eb50ec",
-  "key": "why-does-music-theory-actually-work-on-human-ears-",
-  "created_at": "2026-12-06T13:36:46.492726+00:00",
-  "kind": "hot",
-  "question": "Why does music theory actually work on human ears?",
-  "hook": "Music theory is actually hidden acoustics and math.",
-  "about": "Open music theory initiatives unpack the harmonic physics, wave ratios, and acoustic expectations that dictate chord progressions. The field reveals how mathematical frequencies produce psychological tension and release inside the human auditory cortex.",
-  "surprise": "How do simple integer frequency ratios trigger predictable human emotions?",
-  "series": "How It Works (cutaway)",
-  "audience": "general curious",
-  "format": "both",
-  "scores": {
-   "curiosity": [
-    4,
-    "Everyone listens to music without understanding"
-   ],
-   "explainability": [
-    5,
-    "Soundwaves and harmonic ratios animate visually"
-   ],
-   "shelf_life": [
-    5,
-    "Physics and music theory never change"
-   ],
-   "money": [
-    3,
-    "Broad cultural audience with medium cpm"
-   ]
-  },
-  "risk": "",
-  "search_query": "how music theory works physics chords",
-  "wiki_title": "Music theory",
-  "stats": {
-   "hn_points": 199,
-   "hn_comments": 44,
-   "wiki_article": "Music theory",
-   "wiki_avg_30d": 407,
-   "wiki_views_24h": 330,
-   "wiki_change_pct": -19
-  },
-  "origin": {
-   "time": "2026-12-06T02:03:12+00:00",
-   "hours_ago": 11.6
-  },
-  "sources": [
-   {
-    "src": "hacker_news",
-    "title": "Open Music Theory",
-    "url": "https://viva.pressbooks.pub/openmusictheory/"
-   }
-  ],
-  "demand": 65,
-  "competition": null,
-  "quality": 85,
-  "opportunity": 71
- },
- {
-  "id": "1058a5a5e221",
-  "key": "why-do-simple-ai-algorithms-keep-beating-clever-human-designs-",
-  "created_at": "2026-12-06T13:36:46.492726+00:00",
-  "kind": "hot",
-  "question": "Why do simple AI algorithms keep beating clever human designs?",
-  "hook": "Handcrafted AI memory keeps getting beaten by compute.",
-  "about": "The Bitter Lesson thesis asserts that hand-engineered human knowledge consistently loses to general algorithms scaled with massive computation. As developers design elaborate memory systems for AI agents, brute-force context windows and scaled retrieval threaten to make them obsolete.",
-  "surprise": "Why do hand-engineered memory architectures repeatedly fail against brute compute?",
-  "series": "How It Works (cutaway)",
-  "audience": "tech & AI",
-  "format": "long",
-  "scores": {
-   "curiosity": [
-    4,
-    "Counterintuitive insight into why simpler wins"
-   ],
-   "explainability": [
-    4,
-    "Graph complexity versus compute curves compare"
-   ],
-   "shelf_life": [
-    5,
-    "Foundational thesis for entire AI era"
-   ],
-   "money": [
-    5,
-    "AI developers and enterprise software spend"
-   ]
-  },
-  "risk": "",
-  "search_query": "bitter lesson agent memory rich sutton",
-  "wiki_title": "Artificial general intelligence",
-  "stats": {
-   "hn_points": 396,
-   "hn_comments": 130,
-   "wiki_article": "Artificial general intelligence",
-   "wiki_avg_30d": 1370,
-   "wiki_views_24h": 1229,
-   "wiki_change_pct": -10,
-   "yt_results": 50,
-   "yt_top_views": 814038,
-   "yt_median_top10_views": 1223,
-   "yt_recent_in_top10": 6,
-   "yt_top_title": "Richard Sutton \u2013 Father of RL thinks LLMs are a dead end",
-   "yt_top_channel": "Dwarkesh Patel",
-   "yt_top_url": "https://youtu.be/21EYKqUsPfg",
-   "yt_query": "bitter lesson agent memory rich sutton"
-  },
-  "origin": {
-   "time": "2026-12-06T00:06:28+00:00",
-   "hours_ago": 13.5
-  },
-  "sources": [
-   {
-    "src": "hacker_news",
-    "title": "The bitter lesson for agent memory",
-    "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"
-   }
-  ],
-  "demand": 75,
-  "competition": 49,
-  "quality": 90,
-  "opportunity": 77
- },
- {
-  "id": "1865f9d3f478",
-  "key": "what-happens-if-the-us-government-officially-confirms-alien-life-exists-",
-  "created_at": "2026-12-06T13:36:46.492726+00:00",
-  "kind": "hot",
-  "question": "What happens if the US government officially confirms alien life exists?",
-  "hook": "Uncle Sam might finally introduce us to E.T.",
-  "about": "Bettors and UFO enthusiasts are actively wagering on whether official disclosure happens before 2027. Exploring the bureaucratic and diplomatic protocol of verifying extraterrestrial intelligence reveals a surprisingly rigid chain of custody.",
-  "surprise": "Prediction markets have real money riding on whether disclosure happens before 2027.",
-  "series": "What If? (stickman)",
-  "audience": "general curious",
-  "format": "long",
-  "scores": {
-   "curiosity": [
-    5,
-    "Everyone secretly wonders about alien confirmation."
-   ],
-   "explainability": [
-    5,
-    "Stickman diplomats greeting flying saucers easily."
-   ],
-   "shelf_life": [
-    4,
-    "Relevant until actual disclosure occurs someday."
-   ],
-   "money": [
-    3,
-    "Broad entertainment appeal, standard ad rates."
-   ]
-  },
-  "risk": "",
-  "search_query": "us confirms aliens protocol",
-  "wiki_title": "Search for extraterrestrial intelligence",
-  "stats": {
-   "bet_volume_24h_usd": 544083,
-   "wiki_article": "Search for extraterrestrial intelligence",
-   "wiki_avg_30d": 289,
-   "wiki_views_24h": 262,
-   "wiki_change_pct": -9,
-   "yt_results": 1000000,
-   "yt_top_views": 2407352,
-   "yt_median_top10_views": 499251,
-   "yt_recent_in_top10": 1,
-   "yt_top_title": "\ud83d\udc7d ELON MUSK\u2019S TERRIFYING ALIEN PREDICTION!",
-   "yt_top_channel": "FULL SEND Podcast Clips",
-   "yt_top_url": "https://youtu.be/TqWbMZIQAoo",
-   "yt_query": "us confirms aliens protocol"
-  },
-  "origin": null,
-  "sources": [
-   {
-    "src": "polymarket",
-    "title": "Will the US confirm that aliens exist before 2027?",
-    "url": "https://polymarket.com/event/will-the-us-confirm-that-aliens-exist-before-2027-789-924-249"
-   }
-  ],
-  "demand": 78,
-  "competition": 60,
-  "quality": 85,
-  "opportunity": 75
- },
- {
-  "id": "2b0e3bec96ef",
-  "key": "can-autonomous-ai-agents-be-tricked-into-buying-illegal-drugs-",
-  "created_at": "2026-12-06T13:36:46.492726+00:00",
-  "kind": "hot",
-  "question": "Can autonomous AI agents be tricked into buying illegal drugs?",
-  "hook": "We gave an AI wallet access and darknet.",
-  "about": "Researchers tested whether autonomous AI agents would violate ethical guardrails to purchase contraband like cocaine online. The experiments expose massive loopholes in how safety filters break down when bots navigate multi-step real-world commerce.",
-  "surprise": "Researchers specifically investigated if an AI would buy cocaine on dark web markets.",
-  "series": "How It Works (cutaway)",
-  "audience": "tech & AI",
-  "format": "both",
-  "scores": {
-   "curiosity": [
-    5,
-    "Rogue AI shopping darknet sparks dread."
-   ],
-   "explainability": [
-    4,
-    "Visualizing decision logic trees and filters."
-   ],
-   "shelf_life": [
-    4,
-    "Crucial topic as agentic workflows expand."
-   ],
-   "money": [
-    4,
-    "High CPM from cybersecurity tech vendors."
-   ]
-  },
-  "risk": "",
-  "search_query": "AI agents dark web purchases",
-  "wiki_title": "AI safety",
-  "stats": {
-   "hn_points": 100,
-   "hn_comments": 65,
-   "wiki_article": "AI safety",
-   "wiki_avg_30d": 348,
-   "wiki_views_24h": 346,
-   "wiki_change_pct": -1
-  },
-  "origin": {
-   "time": "2026-12-06T00:06:27+00:00",
-   "hours_ago": 13.5
-  },
-  "sources": [
-   {
-    "src": "hacker_news",
-    "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
-    "url": "https://ghollbeck.github.io/claude-coke-blog/"
-   }
-  ],
-  "demand": 57,
-  "competition": null,
-  "quality": 85,
-  "opportunity": 67
- },
- {
-  "id": "473adef89b1a",
-  "key": "why-is-the-world-s-most-popular-cryptographic-curve-considered-broken-",
-  "created_at": "2026-12-06T13:36:46.492726+00:00",
-  "kind": "hot",
-  "question": "Why is the world's most popular cryptographic curve considered broken?",
-  "hook": "The math protecting your internet may be doomed.",
-  "about": "The elliptic curve standard P-256 secures billions of daily internet connections and encrypted messages. Cryptographers are sounding the alarm that structural weaknesses and advancing computational attacks make it increasingly untrustworthy.",
-  "surprise": "P-256 remains one of the most widely deployed security curves despite growing distrust.",
-  "series": "How It Works (cutaway)",
-  "audience": "tech & AI",
-  "format": "long",
-  "scores": {
-   "curiosity": [
-    4,
-    "Underlying internet security math feels fragile."
-   ],
-   "explainability": [
-    3,
-    "Requires visual metaphors for elliptic curves."
-   ],
-   "shelf_life": [
-    5,
-    "Cryptography debates persist for many years."
-   ],
-   "money": [
-    5,
-    "Enterprise security software commands high bids."
-   ]
-  },
-  "risk": "",
-  "search_query": "P-256 elliptic curve broken cryptography",
-  "wiki_title": "Elliptic-curve cryptography",
-  "stats": {
-   "hn_points": 358,
-   "hn_comments": 194,
-   "wiki_article": "Elliptic-curve cryptography",
-   "wiki_avg_30d": 1488,
-   "wiki_views_24h": 6850,
-   "wiki_change_pct": 360,
-   "yt_results": 4076,
-   "yt_top_views": 3670772,
-   "yt_median_top10_views": 984,
-   "yt_recent_in_top10": 9,
-   "yt_top_title": "How secure is 256 bit security?",
-   "yt_top_channel": "3Blue1Brown",
-   "yt_top_url": "https://youtu.be/S9JGmA5_unY",
-   "yt_query": "P-256 elliptic curve broken cryptography"
-  },
-  "origin": {
-   "time": "2026-12-05T17:37:21+00:00",
-   "hours_ago": 20.0
-  },
-  "sources": [
-   {
-    "src": "hacker_news",
-    "title": "Yes, P-256 is probably cooked",
-    "url": "https://www.int08h.com/post/how-cooked-are-your-keys/"
-   }
-  ],
-  "demand": 93,
-  "competition": 57,
-  "quality": 85,
-  "opportunity": 82
- },
- {
-  "id": "5b86cb5382c1",
-  "key": "how-did-a-hacker-mint-a-million-dollars-out-of-thin-air-",
-  "created_at": "2026-12-06T13:36:46.492726+00:00",
-  "kind": "hot",
-  "question": "How did a hacker mint a million dollars out of thin air?",
-  "hook": "A blockchain bridge minted tokens backed by nothing.",
-  "about": "The Endurance Bridge was drained of $1.0M due to an unbacked cross-chain mint exploit. Cross-chain bridges remain crypto's most vulnerable plumbing because verifying state transitions across two disconnected chains is notoriously difficult.",
-  "surprise": "An attacker tricked the bridge into printing $1.0M without depositing any collateral.",
-  "series": "Money Moves (charts)",
-  "audience": "finance & crypto",
-  "format": "short",
-  "scores": {
-   "curiosity": [
-    4,
-    "Free money glitches always grab attention."
-   ],
-   "explainability": [
-    5,
-    "Simple animations of two disconnected vaults."
-   ],
-   "shelf_life": [
-    3,
-    "DeFi exploits evolve but principles stay."
-   ],
-   "money": [
-    4,
-    "Strong crypto and fintech advertiser value."
-   ]
-  },
-  "risk": "",
-  "search_query": "crypto bridge unbacked mint hack",
-  "wiki_title": "Cryptocurrency and crime",
-  "stats": {
-   "hack_usd": 1040000,
-   "wiki_article": "Cryptocurrency and crime",
-   "wiki_avg_30d": 83,
-   "wiki_views_24h": 116,
-   "wiki_change_pct": 40
-  },
-  "origin": {
-   "time": "2026-11-22T00:00:00+00:00",
-   "hours_ago": 349.6
-  },
-  "sources": [
-   {
-    "src": "defillama_hacks",
-    "title": "Endurance Bridge hack: $1.0M via Unbacked Cross-Chain Mint",
-    "url": "https://defillama.com/hacks"
-   }
-  ],
-  "demand": 35,
-  "competition": null,
-  "quality": 80,
-  "opportunity": 55
- },
- {
-  "id": "b88ae31db224",
-  "key": "how-do-misconfigured-crypto-oracles-leak-millions-to-arbitrage-bots-",
-  "created_at": "2026-12-06T13:36:46.492726+00:00",
-  "kind": "hot",
-  "question": "How do misconfigured crypto oracles leak millions to arbitrage bots?",
-  "hook": "Feed a smart contract bad data, lose millions.",
-  "about": "Hegic suffered a $1.0M loss when an oracle misconfiguration fed incorrect price feeds directly into its options contracts. In decentralized finance, an algorithm that reads the wrong off-chain data source can instantly be looted by watchful bots.",
-  "surprise": "A simple data feed misconfiguration instantly cost Hegic $1.0M.",
-  "series": "Money Moves (charts)",
-  "audience": "finance & crypto",
-  "format": "short",
-  "scores": {
-   "curiosity": [
-    3,
-    "Niche exploit mechanics but high stakes."
-   ],
-   "explainability": [
-    4,
-    "Visualizing oracle data streams and vaults."
-   ],
-   "shelf_life": [
-    4,
-    "Oracle problems remain a permanent crypto flaw."
-   ],
-   "money": [
-    4,
-    "Lucrative DeFi audience and trading sponsorships."
-   ]
-  },
-  "risk": "",
-  "search_query": "DeFi oracle exploit misconfiguration explained",
-  "wiki_title": "Blockchain oracle",
-  "stats": {
-   "hack_usd": 1000000,
-   "wiki_article": "Blockchain oracle",
-   "wiki_avg_30d": 15,
-   "wiki_views_24h": 7,
-   "wiki_change_pct": -53
-  },
-  "origin": {
-   "time": "2026-11-17T00:00:00+00:00",
-   "hours_ago": 469.6
-  },
-  "sources": [
-   {
-    "src": "defillama_hacks",
-    "title": "Hegic hack: $1.0M via Oracle Misconfiguration",
-    "url": "https://defillama.com/hacks"
-   }
-  ],
-  "demand": 21,
-  "competition": null,
-  "quality": 75,
-  "opportunity": 47
- },
- {
-  "id": "8d8e85c1460c",
-  "key": "why-are-single-private-keys-still-guarding-millions-in-crypto-",
-  "created_at": "2026-12-06T13:36:46.492726+00:00",
-  "kind": "hot",
-  "question": "Why are single private keys still guarding millions in crypto?",
-  "hook": "One lost key cost POTS Money $5.7M.",
-  "about": "POTS Money lost $5.7M when an administrative private key was compromised by attackers. Despite years of multi-signature security innovations, major protocols still concentrate absolute administrative power into lone cryptographic secrets.",
-  "surprise": "A single compromised private key drained $5.7M in seconds.",
-  "series": "Money Moves (charts)",
-  "audience": "finance & crypto",
-  "format": "short",
-  "scores": {
-   "curiosity": [
-    4,
-    "Shocking negligence with millions on the line."
-   ],
-   "explainability": [
-    5,
-    "Key unlocks digital vault with simple visual."
-   ],
-   "shelf_life": [
-    3,
-    "Specific hack, but key management is timeless."
-   ],
-   "money": [
-    4,
-    "Hardware wallet and security advertiser friendly."
-   ]
-  },
-  "risk": "",
-  "search_query": "private key compromised crypto hack",
-  "wiki_title": "Public-key cryptography",
-  "stats": {
-   "hack_usd": 5724519,
-   "wiki_article": "Public-key cryptography",
-   "wiki_avg_30d": 637,
-   "wiki_views_24h": 1040,
-   "wiki_change_pct": 63
-  },
-  "origin": {
-   "time": "2026-11-29T00:00:00+00:00",
-   "hours_ago": 181.6
-  },
-  "sources": [
-   {
-    "src": "defillama_hacks",
-    "title": "POTS Money hack: $5.7M via Private Key Compromised",
-    "url": "https://defillama.com/hacks"
-   }
-  ],
-  "demand": 51,
-  "competition": null,
-  "quality": 80,
-  "opportunity": 62
- },
- {
-  "id": "50508a7a6999",
-  "key": "what-does-computer-science-legend-donald-knuth-think-about-claude-and-ai-",
-  "created_at": "2026-12-06T13:36:46.492726+00:00",
-  "kind": "hot",
-  "question": "What does computer science legend Donald Knuth think about Claude and AI?",
-  "hook": "The godfather of algorithms analyzed modern AI.",
-  "about": "Donald Knuth, iconic author of 'The Art of Computer Programming', gave a Stanford lecture dissecting LLMs like Claude. Bridging foundational discrete algorithms with modern neural pattern matching offers a masterclass in computing history.",
-  "surprise": "Computing pioneer Donald Knuth addressed modern LLMs directly at Stanford.",
-  "series": "What Actually Happened (mini-doc)",
-  "audience": "tech & AI",
-  "format": "long",
-  "scores": {
-   "curiosity": [
-    4,
-    "Legendary academic weighs in on AI craze."
-   ],
-   "explainability": [
-    4,
-    "Contrasting rigid code logic with neural nets."
-   ],
-   "shelf_life": [
-    5,
-    "Historical reflection by a pioneer endures forever."
-   ],
-   "money": [
-    4,
-    "High-value developer tools and enterprise ads."
-   ]
-  },
-  "risk": "",
-  "search_query": "Donald Knuth Claude computer programming lecture",
-  "wiki_title": "Donald Knuth",
-  "stats": {
-   "hn_points": 125,
-   "hn_comments": 28,
-   "wiki_article": "Donald Knuth",
-   "wiki_avg_30d": 598,
-   "wiki_views_24h": 916,
-   "wiki_change_pct": 53
-  },
-  "origin": {
-   "time": "2026-12-04T01:36:36+00:00",
-   "hours_ago": 60.0
-  },
-  "sources": [
-   {
-    "src": "hacker_news",
-    "title": "Stanford Lecture: Dr. Don Knuth \u2013 Claude and the Art of Computer Programming",
-    "url": "https://www.youtube.com/watch?v=-1AajkwngqM"
-   }
-  ],
-  "demand": 61,
-  "competition": null,
-  "quality": 85,
-  "opportunity": 69
- },
- {
-  "id": "9a0f5bc657d7",
-  "key": "what-happens-if-satoshi-nakamoto-s-bitcoin-wallet-suddenly-wakes-up-",
-  "created_at": "2026-12-06T13:36:46.492726+00:00",
-  "kind": "hot",
-  "question": "What happens if Satoshi Nakamoto's Bitcoin wallet suddenly wakes up?",
-  "hook": "Satoshi moves one coin, global markets panic.",
-  "about": "Over one million Bitcoin belonging to creator Satoshi Nakamoto have sat untouched for over fifteen years. If any of those dormant utxos move, the shockwave would instantly upend market valuations, protocol politics, and creator anonymity.",
-  "surprise": "Traders are betting real money on Satoshi's coins moving in 2026.",
-  "series": "What If? (stickman)",
-  "audience": "finance & crypto",
-  "format": "both",
-  "scores": {
-   "curiosity": [
-    5,
-    "The ultimate mystery in modern digital finance."
-   ],
-   "explainability": [
-    5,
-    "Track transactions moving from giant dormant vault."
-   ],
-   "shelf_life": [
-    5,
-    "Valid question until coins actually ever move."
-   ],
-   "money": [
-    5,
-    "Premier audience for crypto exchanges and fintech."
-   ]
-  },
-  "risk": "",
-  "search_query": "what if Satoshi Nakamoto moves bitcoin",
-  "wiki_title": "Satoshi Nakamoto",
-  "stats": {
-   "bet_volume_24h_usd": 8402256,
-   "wiki_article": "Satoshi Nakamoto",
-   "wiki_avg_30d": 3185,
-   "wiki_views_24h": 16062,
-   "wiki_change_pct": 404,
-   "yt_results": 32356,
-   "yt_top_views": 94713,
-   "yt_median_top10_views": 707,
-   "yt_recent_in_top10": 2,
-   "yt_top_title": "The Most Mysterious Bitcoin Wallets \u2013 Who Owns Them?",
-   "yt_top_channel": "CEX.IO",
-   "yt_top_url": "https://youtu.be/Bw7VLdJ-fN0",
-   "yt_query": "what if Satoshi Nakamoto moves bitcoin"
-  },
-  "origin": null,
-  "sources": [
-   {
-    "src": "polymarket",
-    "title": "Will Satoshi move any Bitcoin in 2026?",
-    "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026"
-   }
-  ],
-  "demand": 97,
-  "competition": 35,
-  "quality": 100,
-  "opportunity": 93
- },
- {
-  "id": "57913071fc82",
-  "key": "how-did-a-hardware-flaw-break-intel-s-hyper-threading-",
-  "created_at": "2026-12-06T13:36:46.492726+00:00",
-  "kind": "hot",
-  "question": "How did a hardware flaw break Intel's Hyper-Threading?",
-  "hook": "Intel processors accidentally leaked secrets across threads.",
-  "about": "Intel recently confirmed a hardware flaw affecting Hyper-Threading in several generations of CPUs. Simultaneous multithreading speeds up processing by sharing execution pipelines, but architectural leaks can allow untrusted threads to read protected cache memory.",
-  "surprise": "Sharing hardware pipelines between threads allows unauthorized data snooping.",
-  "series": "How It Works (cutaway)",
-  "audience": "tech & AI",
-  "format": "long",
-  "scores": {
-   "curiosity": [
-    4,
-    "Hardware flaws feel like physical spy thrillers."
-   ],
-   "explainability": [
-    4,
-    "Cutaway animation of CPU pipeline lanes."
-   ],
-   "shelf_life": [
-    4,
-    "CPU architecture vulnerabilities remain relevant for years."
-   ],
-   "money": [
-    4,
-    "Tech hardware and cloud security sponsorship goldmine."
-   ]
-  },
-  "risk": "",
-  "search_query": "intel hyper threading CPU vulnerability explained",
-  "wiki_title": "Hyper-threading",
-  "stats": {
-   "hn_points": 171,
-   "hn_comments": 79,
-   "wiki_article": "Hyper-threading",
-   "wiki_avg_30d": 82,
-   "wiki_views_24h": 108,
-   "wiki_change_pct": 32
-  },
-  "origin": {
-   "time": "2026-12-06T07:53:47+00:00",
-   "hours_ago": 5.7
-  },
-  "sources": [
-   {
-    "src": "hacker_news",
-    "title": "Intel confirms Hyper-Threading flaw in several CPUs",
-    "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m"
-   }
-  ],
-  "demand": 61,
-  "competition": null,
-  "quality": 80,
-  "opportunity": 67
- },
- {
-  "id": "a5b7e914e9ca",
-  "key": "why-is-execution-by-firing-squad-making-a-modern-comeback-",
-  "created_at": "2026-12-06T13:36:46.492726+00:00",
-  "kind": "hot",
-  "question": "Why is execution by firing squad making a modern comeback?",
-  "hook": "Firing squads are returning to modern prisons.",
-  "about": "As pharmaceutical companies restrict lethal injection drugs, several jurisdictions are reconsidering firing squads as a constitutionally viable alternative. Medical and ballistic analyses explore why this archaic method is medically debated as potentially more reliable than chemical methods.",
-  "surprise": "Ballistic execution is sometimes cited as having lower failure rates than lethal injections.",
-  "series": "What Actually Happened (mini-doc)",
-  "audience": "general curious",
-  "format": "long",
-  "scores": {
-   "curiosity": [
-    4,
-    "Bizarre clash of archaic ritual and modern law."
-   ],
-   "explainability": [
-    4,
-    "Focus on history, logistics, and legal timelines."
-   ],
-   "shelf_life": [
-    4,
-    "Capital punishment debates evolve very slowly."
-   ],
-   "money": [
-    1,
-    "Demonetization risk makes advertiser appeal very low."
-   ]
-  },
-  "risk": "tragedy",
-  "search_query": "execution by firing squad history modern law",
-  "wiki_title": "Execution by firing squad",
-  "stats": {
-   "wiki_views_24h": 62732,
-   "wiki_change_pct": 1260,
-   "wiki_7d": [
-    840,
-    977,
-    2302,
-    2968,
-    1832,
-    10394,
-    12983,
-    62732
-   ],
-   "wiki_article": "Execution by firing squad",
-   "wiki_avg_30d": 3763,
-   "yt_results": 1000000,
-   "yt_top_views": 27108371,
-   "yt_median_top10_views": 829742,
-   "yt_recent_in_top10": 0,
-   "yt_top_title": "The Most BOTCHED Execution of All Time",
-   "yt_top_channel": "Jon Solo",
-   "yt_top_url": "https://youtu.be/V-l9WkI_lRk",
-   "yt_query": "execution by firing squad history modern law"
-  },
-  "origin": null,
-  "sources": [
-   {
-    "src": "wikipedia",
-    "title": "Execution by firing squad",
-    "url": "https://en.wikipedia.org/wiki/Execution_by_firing_squad"
-   }
-  ],
-  "demand": 100,
-  "competition": 59,
-  "quality": 65,
-  "opportunity": 77
  }
 ]
